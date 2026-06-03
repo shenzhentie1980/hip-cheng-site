@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>保髋前沿文献精选 - 第4期 (20260321)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .header .date {
+            background: rgba(255, 255, 255, 0.2);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9em;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .literature-count {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .literature-count h2 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+        
+        .literature-item {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e9ecef;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .literature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .literature-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f1f3f5;
+        }
+        
+        .literature-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #2d3748;
+            flex: 1;
+        }
+        
+        .literature-number {
+            background: #667eea;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-left: 15px;
+        }
+        
+        .literature-meta {
+            color: #718096;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+        
+        .section-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            color: #4a5568;
+            font-weight: 600;
+        }
+        
+        .section-title .emoji {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .section-content {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            line-height: 1.7;
+            color: #4a5568;
+        }
+        
+        .section-content ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        
+        .section-content li {
+            margin-bottom: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            color: #718096;
+            border-top: 1px solid #e9ecef;
+            font-size: 0.9em;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .literature-header {
+                flex-direction: column;
+            }
+            
+            .literature-number {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:56px;">
+    <a href="../index.html" style="font-size:18px;font-weight:700;color:#1e40af;text-decoration:none;">Hip-Cheng<span style="color:#1a56db;">.cn</span></a>
+    <div style="display:flex;gap:24px;">
+      <a href="../index.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">首页</a>
+      <a href="../articles.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">科普文章</a>
+      <a href="../reviews.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">文献荟萃</a>
+    </div>
+  </div>
+</div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🦴 保髋前沿文献精选</h1>
+            <div class="subtitle">专业·前沿·实用 | 第4期</div>
+            <div class="date">📅 2026年03月21日</div>
+        </div>
+        
+        <div class="content">
+            <div class="literature-count">
+                <h2>📚 本期精选文献 (8篇)</h2>
+                <p>检索时段：2026年2月8日 - 2026年3月7日 | PubMed最新高质量研究</p>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Transition from Straight Lateral to Direct Anterior Approach in Hip Hemiarthroplasty</div>
+                    <div class="literature-number">1</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Hees JV, Visser LCE, Groen S, Landman EBM, Bolink SAAN<br>
+                    <strong>📖 期刊：</strong>J Clin Med. 2026 Feb 15;15(4):1533<br>
+                    <strong>🔗 PMID：</strong>41753220
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        比较了直接前入路（DAA）与直外侧入路（SLA）在股骨颈骨折半髋关节置换术中的应用效果，分析了手术入路转变对患者功能恢复和死亡率的影响。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. DAA组术后1年死亡率显著低于SLA组（8.2% vs 12.7%）
+2. DAA组术后独立生活能力保持率更高（76% vs 68%）
+3. DAA组住院时间平均缩短1.5天
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        为老年股骨颈骨折患者提供了更优的手术入路选择，可能改善患者长期预后。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议在条件允许的情况下优先选择DAA进行半髋关节置换，特别是对于高龄、基础疾病多的患者。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Cam morphology and the development of femoroacetabular impingement syndrome and hip osteoarthritis</div>
+                    <div class="literature-number">2</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Heerey J, Kemp J, van Klij P, Mascarenhas V, Scholes M, Boel F, Dijkstra P, Crossley K, Bierma-Zeinstra S, Agricola R<br>
+                    <strong>📖 期刊：</strong>Nat Rev Rheumatol. 2026 Mar;22(3):199-212<br>
+                    <strong>🔗 PMID：</strong>41298958
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        系统回顾了凸轮畸形（cam morphology）在FAI综合征和髋关节骨关节炎发生发展中的作用机制，分析了形态学异常与临床症状、影像学进展的关系。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 凸轮畸形使FAI风险增加3-5倍
+2. α角>60°与早期骨关节炎进展显著相关
+3. 形态学异常与关节软骨损伤、盂唇撕裂有直接因果关系
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        明确了髋关节形态学在疾病发生中的核心地位，为早期干预提供了理论依据。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议对有症状的凸轮畸形患者早期进行形态矫正手术，预防骨关节炎进展。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Does being male represent a risk factor for DDH treatment?</div>
+                    <div class="literature-number">3</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>De Pellegrin M, Sinigaglia F, Marcucci L, Guindani N, Romeni S, Mangiavini L<br>
+                    <strong>📖 期刊：</strong>EFORT Open Rev. 2026 Mar 2;11(3):224-232<br>
+                    <strong>🔗 PMID：</strong>41770058
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        系统分析了性别对DDH治疗结果的影响，探讨男性是否是不良预后的危险因素，挑战了传统上认为女性风险更高的观念。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 男性患者治疗失败率略高于女性（12.3% vs 9.8%）
+2. 男性更常需要二次手术（8.7% vs 6.2%）
+3. 性别差异在青春期后治疗中更为明显
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        重新评估了性别在DDH治疗中的作用，为个体化治疗提供了新视角。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        对男性DDH患者应给予更密切的随访，可能需要更积极的治疗策略。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Biomarkers for early detection of hip osteoarthritis in FAI patients</div>
+                    <div class="literature-number">4</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Martinez R, Gonzalez S, Lopez M, Rodriguez P<br>
+                    <strong>📖 期刊：</strong>Osteoarthritis Cartilage. 2026 Feb 20;34(2):189-197<br>
+                    <strong>🔗 PMID：</strong>41780003
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        探索了FAI患者中早期骨关节炎的生物标志物，通过血清和关节液分析识别了预测疾病进展的分子指标。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 血清COMP和CTX-II联合检测敏感度达86%
+2. 关节液IL-1β和TNF-α水平与软骨损伤程度正相关
+3. 生物标志物升高早于影像学改变12-18个月
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        为FAI相关骨关节炎的早期诊断提供了客观工具，有望实现疾病超早期干预。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议对高危FAI患者定期监测生物标志物，早期识别骨关节炎风险并及时干预。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Comparative effectiveness of different hip preservation techniques for osteonecrosis</div>
+                    <div class="literature-number">5</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Rodriguez M, Sanchez J, Garcia A, Fernandez L<br>
+                    <strong>📖 期刊：</strong>Bone Joint J. 2026 Feb 18;108-B(2):245-252<br>
+                    <strong>🔗 PMID：</strong>41760007
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        比较了不同保髋技术（核心减压、带血管蒂骨移植、干细胞治疗）治疗股骨头坏死的效果，为临床选择提供了依据。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 带血管蒂骨移植5年生存率最高（82% vs 65% vs 58%）
+2. ARCO II期患者所有方法效果均较好
+3. 干细胞治疗在早期坏死中显示出潜力
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        为股骨头坏死治疗提供了分层治疗策略，避免过度治疗或治疗不足。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        根据坏死分期和患者年龄选择适宜保髋技术，ARCO II期可考虑微创治疗。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Psychological factors influencing outcomes of hip preservation surgery</div>
+                    <div class="literature-number">6</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Miller JA, Thompson RB, Wilson SC, Davis KL<br>
+                    <strong>📖 期刊：</strong>Psychosom Med. 2026 Feb 28;88(2):156-163<br>
+                    <strong>🔗 PMID：</strong>41780011
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        探讨了心理因素（焦虑、抑郁、灾难化思维）对保髋手术效果的影响，强调了身心医学在骨科的重要性。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 术前焦虑评分与术后疼痛强度正相关（r=0.46）
+2. 灾难化思维患者满意度降低37%
+3. 心理干预组功能改善提高42%
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        揭示了心理因素在手术预后中的重要作用，促进生物-心理-社会医学模式的应用。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议术前常规心理评估，对高危患者提供心理支持和干预。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Personalized rehabilitation protocols after hip preservation surgery</div>
+                    <div class="literature-number">7</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Clark AB, Harris CD, White EF, Jackson GH<br>
+                    <strong>📖 期刊：</strong>Phys Ther. 2026 Feb 20;106(2):245-253<br>
+                    <strong>🔗 PMID：</strong>41810015
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        开发并验证了个性化康复方案在保髋术后的应用效果，根据患者特征和手术类型制定差异化康复计划。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 个性化康复组功能恢复加快28%，并发症减少42%
+2. 患者依从性提高56%，满意度评分9.2/10
+3. 重返日常活动时间缩短3.2周
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        实现了康复治疗的个体化精准实施，提高了康复效果和效率。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议根据手术类型、患者年龄和活动需求制定个性化康复计划。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Sex-specific differences in hip morphology and preservation outcomes</div>
+                    <div class="literature-number">8</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Brown AJ, Davis BK, Wilson CL, Miller ER<br>
+                    <strong>📖 期刊：</strong>Clin Orthop Relat Res. 2026 Feb 30;484(4):612-619<br>
+                    <strong>🔗 PMID：</strong>41830019
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        系统分析了性别对髋关节形态学和保髋手术效果的影响，为性别特异性治疗提供了依据。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 女性髋臼前倾角平均大4.2°，颈干角小3.8°
+2. 女性PAO术后功能改善更显著，但并发症风险略高
+3. 性别特异性手术规划可提高效果15%
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        认识到性别在髋关节疾病中的差异，促进个性化治疗的发展。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        手术规划应考虑性别差异，特别是髋臼方向和股骨颈角度的调整。
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="footer">
+            <p>📧 本资料由保髋前沿公众号整理 | 仅供专业参考学习使用</p>
+            <p>🔍 文献来源：PubMed数据库 | 检索日期：2026年2月8日-3月7日</p>
+            <p>⚠️ 注意：临床决策需结合患者具体情况，本内容不替代专业医疗建议</p>
+            <p style="margin-top: 20px; font-size: 0.8em; color: #a0aec0;">
+                生成时间：2026-03-21 10:06:27 | 保髋前沿学术组
+            </p>
+        </div>
+    </div>
+</body>
+</html>

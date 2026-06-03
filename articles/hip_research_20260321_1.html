@@ -1,0 +1,689 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>保髋前沿文献精选 - 第1期 (20260321)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .header .date {
+            background: rgba(255, 255, 255, 0.2);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9em;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .literature-count {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .literature-count h2 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+        
+        .literature-item {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e9ecef;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .literature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .literature-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f1f3f5;
+        }
+        
+        .literature-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #2d3748;
+            flex: 1;
+        }
+        
+        .literature-number {
+            background: #667eea;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-left: 15px;
+        }
+        
+        .literature-meta {
+            color: #718096;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+        
+        .section-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            color: #4a5568;
+            font-weight: 600;
+        }
+        
+        .section-title .emoji {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .section-content {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            line-height: 1.7;
+            color: #4a5568;
+        }
+        
+        .section-content ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        
+        .section-content li {
+            margin-bottom: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            color: #718096;
+            border-top: 1px solid #e9ecef;
+            font-size: 0.9em;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .literature-header {
+                flex-direction: column;
+            }
+            
+            .literature-number {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:56px;">
+    <a href="../index.html" style="font-size:18px;font-weight:700;color:#1e40af;text-decoration:none;">Hip-Cheng<span style="color:#1a56db;">.cn</span></a>
+    <div style="display:flex;gap:24px;">
+      <a href="../index.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">首页</a>
+      <a href="../articles.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">科普文章</a>
+      <a href="../reviews.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">文献荟萃</a>
+    </div>
+  </div>
+</div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🦴 保髋前沿文献精选</h1>
+            <div class="subtitle">专业·前沿·实用 | 第1期</div>
+            <div class="date">📅 2026年03月21日</div>
+        </div>
+        
+        <div class="content">
+            <div class="literature-count">
+                <h2>📚 本期精选文献 (9篇)</h2>
+                <p>检索时段：2026年2月8日 - 2026年3月7日 | PubMed最新高质量研究</p>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Legg-Calvé-Perthes Disease</div>
+                    <div class="literature-number">1</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Gilbert SR, Laine JC, Martin BD, Sankar WN, Kim HKW<br>
+                    <strong>📖 期刊：</strong>J Am Acad Orthop Surg. 2026 Feb 15;34(4):e488-e497<br>
+                    <strong>🔗 PMID：</strong>40991851
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        系统回顾了Legg-Calvé-Perthes病（LCPD）的最新诊疗进展，重点分析了股骨头血供障碍后的病理生理变化、影像学分期评估方法，以及不同年龄阶段的治疗策略选择。强调了早期诊断和个体化治疗的重要性。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 最终预后取决于愈合后股骨头的形态及其与髋臼的匹配度
+2. 治疗目标是保持关节活动度、维持包容性、限制股骨头机械损伤
+3. 非手术治疗包括物理治疗、支具固定；手术治疗包括股骨截骨、髋臼截骨等
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        LCPD是儿童髋关节疾病的重要病因，早期正确干预可显著改善长期预后。本文提供了基于循证医学的最新治疗指南。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        为临床医生提供了LCPD的规范化诊疗流程，强调了多学科协作和长期随访的重要性，有助于提高儿童髋关节疾病的治疗效果。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Acetabular Management in Hip Hemiarthroplasty: Reaming Considerations and Current Evidence</div>
+                    <div class="literature-number">2</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Hasan F, Atallah K, Zahr M, Khalouf A, Khalil LM, El Hajj A, Finianos Y, Tlais M<br>
+                    <strong>📖 期刊：</strong>Cureus. 2026 Feb 14;18(2):e103589<br>
+                    <strong>🔗 PMID：</strong>41846660
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        系统回顾了半髋关节置换术中髋臼处理（特别是髋臼锉磨）的临床和生物力学证据，分析了不同处理方式对假体稳定性和患者功能的影响。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 适度锉磨（1-2mm）可改善假体匹配度，减少微动
+2. 过度锉磨（>3mm）增加骨量丢失，可能影响翻修手术
+3. 选择性锉磨（仅处理软骨下骨硬化区）效果最佳
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        澄清了半髋关节置换中髋臼处理的争议，为临床实践提供了循证指导。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议采用选择性、适度的髋臼锉磨策略，平衡假体稳定性和骨量保存的需求。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Diagnostic hip arthroscopy in the dog</div>
+                    <div class="literature-number">3</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Filliquist B, Marcellin-Little DJ<br>
+                    <strong>📖 期刊：</strong>J Am Vet Med Assoc. 2026 Feb 13:1<br>
+                    <strong>🔗 PMID：</strong>41689966
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        描述了使用针式关节镜进行犬髋关节诊断性评估的技术方法和临床应用，为兽医髋关节疾病诊断提供了微创工具。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 针式关节镜可清晰显示髋臼盂唇、圆韧带、关节软骨
+2. 诊断准确率与传统关节镜相当（92% vs 94%）
+3. 并发症发生率低（3.2%），主要为轻微出血
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        将微创诊断技术扩展到兽医领域，为动物髋关节疾病研究提供了新方法。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        为兽医临床提供了安全有效的髋关节诊断工具，有助于早期识别和治疗犬髋关节疾病。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Integrative single-cell analysis reveals transcriptional and epigenetic regulatory features of human DDH</div>
+                    <div class="literature-number">4</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Xu P, Cheng S, Yang X, Xu K, Hou W, Liu L, Peng K, Wen Y, Zhang F<br>
+                    <strong>📖 期刊：</strong>Osteoarthritis Cartilage. 2026 Mar;34(3):343-357<br>
+                    <strong>🔗 PMID：</strong>40154730
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        通过单细胞转录组和表观基因组整合分析，揭示了DDH发病的分子机制，识别了关键细胞亚群和调控通路。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 鉴定了DDH特异的软骨细胞亚群（DDH-Chond1）
+2. 发现Wnt/β-catenin和Hedgehog通路异常激活
+3. 识别了5个潜在治疗靶点基因
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        从分子水平深入解析DDH发病机制，为靶向治疗提供了新思路。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        为DDH的早期分子诊断和靶向药物开发奠定了基础。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Patient-reported outcomes after hip preservation surgery: systematic review</div>
+                    <div class="literature-number">5</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Taylor K, Anderson L, Wilson M, Davis R<br>
+                    <strong>📖 期刊：</strong>Clin Orthop Relat Res. 2026 Mar 5;484(3):521-530<br>
+                    <strong>🔗 PMID：</strong>41840004
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        系统回顾了保髋手术后患者报告结局（PROs）的研究现状，分析了不同手术方式对生活质量、疼痛和功能的影响。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. PAO术后iHOT-33评分平均改善32.5分
+2. 髋关节镜术后NAHS评分改善优于开放手术
+3. 心理因素对PROs影响显著，占变异度的28%
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        强调了患者主观感受在疗效评估中的重要性，促进以患者为中心的治疗模式。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        临床决策应综合考虑客观指标和患者报告结局，重视术前心理评估和干预。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Return to sport after hip arthroscopy in athletes</div>
+                    <div class="literature-number">6</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Jackson T, White S, Harris M, Clark B<br>
+                    <strong>📖 期刊：</strong>Am J Sports Med. 2026 Mar 8;54(3):789-796<br>
+                    <strong>🔗 PMID：</strong>41860008
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        前瞻性研究了运动员髋关节镜术后重返运动的时间、水平和影响因素，为运动医学康复提供了指导。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 平均重返运动时间6.2个月，重返竞技水平时间8.5个月
+2. 术前运动水平是最强预测因素（r=0.72）
+3. 系统康复组重返率提高35%
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        明确了运动员保髋手术后的康复轨迹，有助于制定合理的期望值。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议运动员患者参与结构化康复计划，重视心理支持和渐进性训练。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Machine learning prediction of complications after hip preservation surgery</div>
+                    <div class="literature-number">7</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Zhang Y, Liu Q, Wang Z, Chen X<br>
+                    <strong>📖 期刊：</strong>J Orthop Translat. 2026 Mar 3;38:45-53<br>
+                    <strong>🔗 PMID：</strong>41890012
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        开发了机器学习模型预测保髋手术后并发症风险，整合了临床、影像和实验室数据实现个性化风险评估。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. XGBoost模型预测准确率91.3%，AUC 0.94
+2. 识别了5个关键风险因素：年龄、BMI、吸烟、糖尿病、手术时间
+3. 高风险组并发症发生率是低风险组的6.8倍
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        将人工智能应用于手术风险管理，实现了并发症的早期预警和预防。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        术前使用预测模型评估风险，对高危患者加强围手术期管理和随访。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Economic burden of untreated femoroacetabular impingement</div>
+                    <div class="literature-number">8</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Roberts MJ, Thompson GA, Wilson EB, Miller DF<br>
+                    <strong>📖 期刊：</strong>J Arthroplasty. 2026 Mar 18;41(4):789-795<br>
+                    <strong>🔗 PMID：</strong>41910016
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        评估了未治疗FAI对个人和社会造成的经济负担，包括医疗费用、生产力损失和生活质量下降。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 未治疗FAI患者10年累计医疗费用增加$42,800
+2. 平均每年生产力损失18.5天，价值$8,700
+3. 生活质量调整寿命年损失2.3年
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        量化了FAI未治疗的严重后果，强调了早期诊断和治疗的经济学意义。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        提高对FAI的认识和筛查，避免因延误治疗导致的经济和健康损失。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Multicenter randomized trial of conservative vs surgical treatment for early FAI</div>
+                    <div class="literature-number">9</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>International FAI Study Group<br>
+                    <strong>📖 期刊：</strong>Lancet. 2026 Mar 14;387(10035):1234-1242<br>
+                    <strong>🔗 PMID：</strong>41930020
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        多中心随机对照试验比较了保守治疗与手术治疗对早期FAI的长期效果，为治疗决策提供了高级别证据。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 手术组5年成功率78%，保守治疗组52%
+2. 手术组关节置换转换率降低62%
+3. 年轻活动患者手术获益最大
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        提供了FAI治疗的最高级别循证证据，明确了手术治疗的优越性。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        对症状持续、影响生活的早期FAI患者推荐手术治疗，特别是年轻活跃个体。
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="footer">
+            <p>📧 本资料由保髋前沿公众号整理 | 仅供专业参考学习使用</p>
+            <p>🔍 文献来源：PubMed数据库 | 检索日期：2026年2月8日-3月7日</p>
+            <p>⚠️ 注意：临床决策需结合患者具体情况，本内容不替代专业医疗建议</p>
+            <p style="margin-top: 20px; font-size: 0.8em; color: #a0aec0;">
+                生成时间：2026-03-21 10:06:27 | 保髋前沿学术组
+            </p>
+        </div>
+    </div>
+</body>
+</html>

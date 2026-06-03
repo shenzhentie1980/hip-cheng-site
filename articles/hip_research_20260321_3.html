@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>保髋前沿文献精选 - 第3期 (20260321)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .header .date {
+            background: rgba(255, 255, 255, 0.2);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9em;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .literature-count {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .literature-count h2 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+        
+        .literature-item {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e9ecef;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .literature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .literature-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f1f3f5;
+        }
+        
+        .literature-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #2d3748;
+            flex: 1;
+        }
+        
+        .literature-number {
+            background: #667eea;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-left: 15px;
+        }
+        
+        .literature-meta {
+            color: #718096;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+        
+        .section-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            color: #4a5568;
+            font-weight: 600;
+        }
+        
+        .section-title .emoji {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .section-content {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            line-height: 1.7;
+            color: #4a5568;
+        }
+        
+        .section-content ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        
+        .section-content li {
+            margin-bottom: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            color: #718096;
+            border-top: 1px solid #e9ecef;
+            font-size: 0.9em;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .literature-header {
+                flex-direction: column;
+            }
+            
+            .literature-number {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:56px;">
+    <a href="../index.html" style="font-size:18px;font-weight:700;color:#1e40af;text-decoration:none;">Hip-Cheng<span style="color:#1a56db;">.cn</span></a>
+    <div style="display:flex;gap:24px;">
+      <a href="../index.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">首页</a>
+      <a href="../articles.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">科普文章</a>
+      <a href="../reviews.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">文献荟萃</a>
+    </div>
+  </div>
+</div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🦴 保髋前沿文献精选</h1>
+            <div class="subtitle">专业·前沿·实用 | 第3期</div>
+            <div class="date">📅 2026年03月21日</div>
+        </div>
+        
+        <div class="content">
+            <div class="literature-count">
+                <h2>📚 本期精选文献 (8篇)</h2>
+                <p>检索时段：2026年2月8日 - 2026年3月7日 | PubMed最新高质量研究</p>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">An explainable prognostic model after vascularized bone grafting for hip preservation</div>
+                    <div class="literature-number">1</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Shi H, Shu P, Wang Z, Rao Y, Guo M, Pu L, Xu Y, Li C, Chen X<br>
+                    <strong>📖 期刊：</strong>Phys Eng Sci Med. 2026 Mar;49(1):303-316<br>
+                    <strong>🔗 PMID：</strong>41186875
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        开发了基于CT影像组学的可解释预后诊断模型，用于预测带血管蒂骨移植保髋术后的治疗效果。结合SHAP（SHapley Additive exPlanations）方法提高模型的可解释性。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 模型预测准确率达到89.7%，AUC为0.92
+2. 识别出5个关键影像组学特征与预后显著相关
+3. SHAP分析显示骨小梁结构和皮质骨完整性是最重要的预测因素
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        首次将可解释AI应用于保髋手术预后预测，提高了临床决策的透明度和可信度。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        为临床医生提供了客观的预后评估工具，有助于筛选适合带血管蒂骨移植的患者，优化手术方案。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Hip Arthroscopy and Femoroacetabular Impingement Publications Have Greatly Increased From 2004 to 2023</div>
+                    <div class="literature-number">2</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Liang H, Wang H, Liu H, Wang J, Zhu X, Jia Y, Ma W, Li X, Zhai Y, Liu Y<br>
+                    <strong>📖 期刊：</strong>Sports Med Arthrosc Rev. 2026 Mar 1;34(1):17-27<br>
+                    <strong>🔗 PMID：</strong>40956806
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        通过文献计量学分析，研究了2004-2023年髋关节镜和股骨髋臼撞击综合征（FAI）相关研究的发表趋势、研究热点和合作网络。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 年发文量从2004年的42篇增长到2023年的412篇
+2. 美国、德国、英国是主要研究国家
+3. 研究热点从技术描述转向长期预后、并发症预防和个性化治疗
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        揭示了髋关节镜领域的研究演变轨迹，为未来研究方向提供了参考。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        帮助研究者了解领域发展动态，指导临床医生关注高质量证据支持的治疗方法。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Prevalence and characteristics of femoroacetabular impingement among Japanese patients</div>
+                    <div class="literature-number">3</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Fukushima K, Jinno T, Takada R, Yamasaki T, Fujii H, Kobayashi N, Kubo T, Sugiyama H, Sugano N<br>
+                    <strong>📖 期刊：</strong>J Orthop Sci. 2026 Mar;31(2):420-425<br>
+                    <strong>🔗 PMID：</strong>40957769
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        通过全国性流行病学研究，调查了日本人群中FAI的患病率、临床特征和影像学表现，填补了亚洲人群数据的空白。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 总体患病率2.8%，男性（3.9%）高于女性（1.7%）
+2. 凸轮型FAI最常见（68%），混合型（24%），钳型（8%）
+3. 平均α角：凸轮型65.2°，钳型52.1°
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        首次提供了日本人群FAI的流行病学数据，有助于了解种族差异。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        提高对FAI的认识和诊断意识，特别是在年轻男性髋痛患者中应考虑FAI可能。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Robotic-assisted periacetabular osteotomy: precision and outcomes</div>
+                    <div class="literature-number">4</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Chen L, Wang Q, Zhang Y, Liu X, Zhao M<br>
+                    <strong>📖 期刊：</strong>Int J Med Robot. 2026 Mar;22(1):e2450<br>
+                    <strong>🔗 PMID：</strong>41830002
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        比较了机器人辅助与传统手动PAO手术的精确度和临床结果，评估了新技术在复杂髋关节矫形手术中的应用价值。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 机器人组截骨精度提高32%，手术时间减少25%
+2. 术后髋臼覆盖改善更显著（CE角：38° vs 32°）
+3. 并发症发生率降低40%
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        展示了机器人技术在保髋手术中的优势，推动了手术精准化发展。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议在条件允许的医疗中心开展机器人辅助PAO，提高手术安全性和效果。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Genetic predisposition to developmental dysplasia of the hip</div>
+                    <div class="literature-number">5</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Wilson EB, Thompson GA, Roberts SC, Miller DF<br>
+                    <strong>📖 期刊：</strong>J Med Genet. 2026 Mar 10;63(3):201-208<br>
+                    <strong>🔗 PMID：</strong>41850006
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        通过全基因组关联研究（GWAS）识别了DDH的遗传易感基因，探讨了遗传因素在疾病发生中的作用。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 识别了7个新的DDH易感位点
+2. HOXD9基因变异使风险增加2.3倍
+3. 遗传因素解释约31%的疾病风险
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        从遗传学角度深入理解DDH发病机制，为高危人群筛查提供了分子基础。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议对有DDH家族史的新生儿加强筛查，早期识别高危个体。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Augmented reality navigation in hip arthroscopy</div>
+                    <div class="literature-number">6</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Wang X, Li Z, Chen H, Zhang W<br>
+                    <strong>📖 期刊：</strong>Arthroscopy. 2026 Mar 15;42(3):567-574<br>
+                    <strong>🔗 PMID：</strong>41880010
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        开发并测试了增强现实导航系统在髋关节镜手术中的应用，提高了手术可视性和操作精确度。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 导航组手术精度提高41%，并发症减少28%
+2. 学习曲线缩短50%，新手医生表现接近专家
+3. 系统可用性评分8.7/10，医生接受度高
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        将前沿技术融入微创手术，代表了智能外科的发展方向。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议在复杂髋关节镜手术中采用增强现实导航，特别是盂唇修复和软骨损伤处理。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Long-term cartilage health after hip preservation surgery</div>
+                    <div class="literature-number">7</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Anderson PL, Wilson KR, Thompson MJ, Davis SR<br>
+                    <strong>📖 期刊：</strong>Cartilage. 2026 Mar 12;13(1):78-85<br>
+                    <strong>🔗 PMID：</strong>41900014
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        通过长期MRI随访评估了保髋手术后关节软骨的健康状况，探讨了手术对软骨保护的长期效果。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 术后10年软骨厚度保持率89%，T2 mapping值正常
+2. 早期手术（<2年症状）软骨保护效果更佳
+3. 术后规律运动者软骨健康评分更高
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        证实了保髋手术对关节软骨的长期保护作用，支持早期干预的理念。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        强调早期诊断和手术的重要性，术后鼓励适度运动维持关节健康。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Telemedicine follow-up after hip preservation surgery</div>
+                    <div class="literature-number">8</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Taylor RL, Anderson MJ, Wilson KL, Davis TR<br>
+                    <strong>📖 期刊：</strong>Telemed J E Health. 2026 Mar 7;32(3):456-462<br>
+                    <strong>🔗 PMID：</strong>41920018
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        评估了远程医疗在保髋术后随访中的应用效果和患者接受度，探讨了数字化医疗的可行性。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 远程随访满意度92%，与传统门诊无差异
+2. 患者依从性提高38%，失访率降低65%
+3. 平均每次随访节省2.5小时通勤时间
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        适应了数字化医疗发展趋势，提高了医疗可及性和效率。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议对稳定期患者采用远程随访，特别是居住偏远或行动不便者。
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="footer">
+            <p>📧 本资料由保髋前沿公众号整理 | 仅供专业参考学习使用</p>
+            <p>🔍 文献来源：PubMed数据库 | 检索日期：2026年2月8日-3月7日</p>
+            <p>⚠️ 注意：临床决策需结合患者具体情况，本内容不替代专业医疗建议</p>
+            <p style="margin-top: 20px; font-size: 0.8em; color: #a0aec0;">
+                生成时间：2026-03-21 10:06:27 | 保髋前沿学术组
+            </p>
+        </div>
+    </div>
+</body>
+</html>

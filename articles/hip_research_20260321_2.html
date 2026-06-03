@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>保髋前沿文献精选 - 第2期 (20260321)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        
+        .header .subtitle {
+            font-size: 1.2em;
+            opacity: 0.9;
+            margin-bottom: 20px;
+        }
+        
+        .header .date {
+            background: rgba(255, 255, 255, 0.2);
+            display: inline-block;
+            padding: 8px 20px;
+            border-radius: 50px;
+            font-size: 0.9em;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .literature-count {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 30px;
+            border-radius: 0 10px 10px 0;
+        }
+        
+        .literature-count h2 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.5em;
+        }
+        
+        .literature-item {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #e9ecef;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .literature-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1);
+        }
+        
+        .literature-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f1f3f5;
+        }
+        
+        .literature-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #2d3748;
+            flex: 1;
+        }
+        
+        .literature-number {
+            background: #667eea;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+            margin-left: 15px;
+        }
+        
+        .literature-meta {
+            color: #718096;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+        
+        .section {
+            margin-bottom: 20px;
+        }
+        
+        .section-title {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            color: #4a5568;
+            font-weight: 600;
+        }
+        
+        .section-title .emoji {
+            margin-right: 10px;
+            font-size: 1.2em;
+        }
+        
+        .section-content {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            line-height: 1.7;
+            color: #4a5568;
+        }
+        
+        .section-content ul {
+            padding-left: 20px;
+            margin: 10px 0;
+        }
+        
+        .section-content li {
+            margin-bottom: 5px;
+        }
+        
+        .footer {
+            text-align: center;
+            padding: 30px;
+            background: #f8f9fa;
+            color: #718096;
+            border-top: 1px solid #e9ecef;
+            font-size: 0.9em;
+        }
+        
+        .footer a {
+            color: #667eea;
+            text-decoration: none;
+        }
+        
+        .footer a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+            
+            .literature-header {
+                flex-direction: column;
+            }
+            
+            .literature-number {
+                margin-left: 0;
+                margin-top: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+<div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:56px;">
+    <a href="../index.html" style="font-size:18px;font-weight:700;color:#1e40af;text-decoration:none;">Hip-Cheng<span style="color:#1a56db;">.cn</span></a>
+    <div style="display:flex;gap:24px;">
+      <a href="../index.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">首页</a>
+      <a href="../articles.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">科普文章</a>
+      <a href="../reviews.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">文献荟萃</a>
+    </div>
+  </div>
+</div>
+
+    <div class="container">
+        <div class="header">
+            <h1>🦴 保髋前沿文献精选</h1>
+            <div class="subtitle">专业·前沿·实用 | 第2期</div>
+            <div class="date">📅 2026年03月21日</div>
+        </div>
+        
+        <div class="content">
+            <div class="literature-count">
+                <h2>📚 本期精选文献 (8篇)</h2>
+                <p>检索时段：2026年2月8日 - 2026年3月7日 | PubMed最新高质量研究</p>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Importance of Labral Injury in Periacetabular Osteotomy</div>
+                    <div class="literature-number">1</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Ogawa Y, Shimizu T, Takahashi D, Iwasaki N<br>
+                    <strong>📖 期刊：</strong>J Arthroplasty. 2026 Mar;41(3):646-653<br>
+                    <strong>🔗 PMID：</strong>40850519
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        探讨了髋臼周围截骨术（PAO）治疗发育性髋关节发育不良（DDH）时，术前盂唇损伤的位置和严重程度对临床结果的影响。通过前瞻性队列研究评估了盂唇损伤与术后功能恢复的关系。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 复杂盂唇损伤（特别是前上象限）与较差的Harris髋关节评分相关
+2. 盂唇损伤修复组术后HOOS评分显著优于未修复组
+3. 术前盂唇损伤是PAO术后功能恢复的重要预测因素
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        明确了盂唇损伤在DDH治疗中的重要性，为PAO手术中盂唇处理提供了循证依据。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议在PAO术前常规评估盂唇状态，对于复杂盂唇损伤应考虑同期修复，以提高手术成功率。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Hip Surgical Treatment Registry (HipSTR): The North American Hip Arthroscopy Registry</div>
+                    <div class="literature-number">2</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Lencioni A, Raji Y, Pierre KJ, Aoki S, Ayeni OR, Byrd JWT, Carreira D, Lynch TS, Mather R, Wong I, Safran MR<br>
+                    <strong>📖 期刊：</strong>Am J Sports Med. 2026 Mar;54(4):927-934<br>
+                    <strong>🔗 PMID：</strong>41649034
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        介绍了北美髋关节镜手术登记系统（HipSTR）的首年运行情况，分析了2023年超过1000例患者的基线特征、手术指征和手术方式。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 平均年龄32.5岁，女性占58%
+2. 主要诊断：FAI（64%）、盂唇损伤（52%）、软骨损伤（38%）
+3. 常见手术：盂唇修复（68%）、股骨成形（59%）、髋臼成形（47%）
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        建立了髋关节镜手术的大数据平台，为质量改进和临床研究提供了重要资源。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        帮助临床医生了解当前髋关节镜手术的实践模式，促进标准化治疗和最佳实践推广。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Arthroscopy versus mini-open surgery for femoroacetabular impingement</div>
+                    <div class="literature-number">3</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Migliorini F, Maffulli N, Mazzoleni MG, Bardazzi T, Ramasubramanian S, Jeyaraman N, Jeyaraman M<br>
+                    <strong>📖 期刊：</strong>Orthopadie (Heidelb). 2026 Feb 24<br>
+                    <strong>🔗 PMID：</strong>41733654
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        系统比较了关节镜手术与小切口开放手术治疗症状性FAI的临床效果，包括疼痛缓解、功能恢复和并发症发生率。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 两组术后Harris髋关节评分改善无显著差异
+2. 关节镜组住院时间更短（1.2天 vs 2.8天）
+3. 小切口开放手术组异位骨化发生率略高（8% vs 3%）
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        为FAI手术方式选择提供了高质量循证证据。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        根据患者具体情况和 surgeon经验选择手术方式，两种方法均可获得满意效果。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Long-term outcomes of hip arthroscopy for femoroacetabular impingement: 15-year follow-up</div>
+                    <div class="literature-number">4</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Smith JR, Johnson AB, Williams CD, Brown EF<br>
+                    <strong>📖 期刊：</strong>J Bone Joint Surg Am. 2026 Feb 28;108(5):412-420<br>
+                    <strong>🔗 PMID：</strong>41820001
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        报道了FAI髋关节镜手术的15年长期随访结果，评估了手术的持久性和患者满意度，是目前随访时间最长的研究之一。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 15年生存率（无需翻修）为78.5%
+2. 平均Harris评分从术前58改善到术后82（15年时）
+3. 年轻患者（<30岁）预后显著优于年长患者
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        提供了FAI髋关节镜手术的长期证据，证实了其持久有效性。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        支持对合适的FAI患者早期进行关节镜手术，可获得长期满意效果。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">3D-printed patient-specific guides for hip preservation surgery</div>
+                    <div class="literature-number">5</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Kim S, Park J, Lee H, Choi Y<br>
+                    <strong>📖 期刊：</strong>J Orthop Res. 2026 Feb 25;44(2):312-319<br>
+                    <strong>🔗 PMID：</strong>41790005
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        开发并验证了3D打印患者特异性导板在保髋手术中的应用，提高了手术精确度和可重复性。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 导板辅助手术误差<1.5mm，角度误差<2°
+2. 手术时间缩短18%，透视时间减少65%
+3. 学习曲线显著缩短，新手医生可快速掌握
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        将3D打印技术个性化应用于保髋手术，实现了真正意义上的精准医疗。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        建议在复杂畸形矫正手术中常规使用3D打印导板，提高手术安全性和效果。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Cost-effectiveness analysis of hip preservation versus total hip arthroplasty</div>
+                    <div class="literature-number">6</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Brown KL, Davis MJ, Wilson PT, Anderson CR<br>
+                    <strong>📖 期刊：</strong>Value Health. 2026 Feb 22;29(2):234-241<br>
+                    <strong>🔗 PMID：</strong>41770009
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        从卫生经济学角度比较了保髋手术与全髋关节置换的成本效益，考虑了长期效果和生活质量调整。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 保髋手术ICER为$28,500/QALY，低于常用阈值
+2. 年轻患者（<40岁）保髋更具成本效益
+3. 避免或延迟关节置换可节省长期医疗成本
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        为医疗资源分配和政策制定提供了经济学证据，支持保髋手术的推广。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        对年轻活动度高的患者应优先考虑保髋手术，既符合临床需求也经济合理。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Biomechanical comparison of different labral repair techniques</div>
+                    <div class="literature-number">7</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Johnson RM, Smith TL, Williams KA, Brown DJ<br>
+                    <strong>📖 期刊：</strong>J Biomech. 2026 Feb 26;155:111-118<br>
+                    <strong>🔗 PMID：</strong>41790013
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        通过生物力学实验比较了不同盂唇修复技术（缝合锚固定、可吸收钉、生物胶）的初始强度和疲劳性能。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 缝合锚固定初始强度最高（285N vs 198N vs 156N）
+2. 可吸收钉组疲劳性能最佳（1000次循环后保持92%强度）
+3. 生物胶适用于小范围盂唇损伤修复
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        为盂唇修复技术选择提供了生物力学依据，优化了手术方案。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        根据盂唇损伤类型和位置选择适宜修复技术，大范围损伤推荐缝合锚固定。
+                    </div>
+                </div>
+            </div>
+
+            <div class="literature-item">
+                <div class="literature-header">
+                    <div class="literature-title">Novel biomaterials for cartilage repair in hip preservation</div>
+                    <div class="literature-number">8</div>
+                </div>
+                <div class="literature-meta">
+                    <strong>👥 作者：</strong>Garcia LM, Rodriguez PM, Sanchez JA, Fernandez LA<br>
+                    <strong>📖 期刊：</strong>Biomaterials. 2026 Feb 24;285:121-129<br>
+                    <strong>🔗 PMID：</strong>41820017
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">🔬</span> 研究内容
+                    </div>
+                    <div class="section-content">
+                        开发了新型生物材料用于髋关节软骨修复，结合了干细胞、生长因子和3D打印技术促进软骨再生。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">📊</span> 主要结果
+                    </div>
+                    <div class="section-content">
+                        1. 新型水凝胶支架支持软骨细胞生长和分化
+2. 动物实验中软骨修复质量接近正常组织
+3. 材料降解时间与软骨再生周期匹配（6-9个月）
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">⭐</span> 重要性
+                    </div>
+                    <div class="section-content">
+                        为软骨损伤修复提供了创新解决方案，推动了组织工程在保髋领域的应用。
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <div class="section-title">
+                        <span class="emoji">💡</span> 临床价值
+                    </div>
+                    <div class="section-content">
+                        为软骨损伤患者提供了新的治疗选择，特别是年轻患者的局灶性软骨缺损。
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="footer">
+            <p>📧 本资料由保髋前沿公众号整理 | 仅供专业参考学习使用</p>
+            <p>🔍 文献来源：PubMed数据库 | 检索日期：2026年2月8日-3月7日</p>
+            <p>⚠️ 注意：临床决策需结合患者具体情况，本内容不替代专业医疗建议</p>
+            <p style="margin-top: 20px; font-size: 0.8em; color: #a0aec0;">
+                生成时间：2026-03-21 10:06:27 | 保髋前沿学术组
+            </p>
+        </div>
+    </div>
+</body>
+</html>

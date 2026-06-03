@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>保髋前沿 | 2025年第1期 - 4</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        .header h1 { font-size: 42px; font-weight: 700; margin-bottom: 15px; }
+        .header .subtitle { font-size: 18px; opacity: 0.9; font-style: italic; }
+        .header .date { margin-top: 20px; font-size: 16px; opacity: 0.8; }
+        .intro {
+            padding: 40px;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+            border-left: 5px solid #667eea;
+        }
+        .article { padding: 40px; border-bottom: 1px solid #e9ecef; }
+        .article:last-child { border-bottom: none; }
+        .article-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .article-title { font-size: 24px; font-weight: 700; color: #2d3436; margin-bottom: 15px; }
+        .article-title-en {
+            font-size: 14px;
+            color: #636e72;
+            font-style: italic;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #74b9ff;
+        }
+        .meta { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; }
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #636e72;
+            background: #f1f3f4;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+        .pmid { background: #e8f5e9; color: #2e7d32; }
+        .content-block { margin-bottom: 25px; }
+        .content-header { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
+        .content-title { font-size: 18px; font-weight: 700; }
+        .content-text {
+            font-size: 16px;
+            color: #2d3436;
+            line-height: 1.9;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            border-left: 4px solid;
+        }
+        .study .content-title { color: #0984e3; }
+        .study .content-text { border-color: #0984e3; background: #ebf5fb; }
+        .results .content-title { color: #00b894; }
+        .results .content-text { border-color: #00b894; background: #e8f8f5; }
+        .importance .content-title { color: #e17055; }
+        .importance .content-text { border-color: #e17055; background: #fdf2e9; }
+        .clinical .content-title { color: #a29bfe; }
+        .clinical .content-text { border-color: #a29bfe; background: #f3f0ff; }
+        .divider {
+            height: 3px;
+            background: linear-gradient(to right, #667eea, #764ba2, #667eea);
+            margin: 30px 0;
+            border-radius: 2px;
+        }
+        .footer {
+            background: linear-gradient(135deg, #2d3436 0%, #636e72 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .header { padding: 40px 20px; }
+            .header h1 { font-size: 32px; }
+            .article { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+<div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:56px;">
+    <a href="../index.html" style="font-size:18px;font-weight:700;color:#1e40af;text-decoration:none;">Hip-Cheng<span style="color:#1a56db;">.cn</span></a>
+    <div style="display:flex;gap:24px;">
+      <a href="../index.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">首页</a>
+      <a href="../articles.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">科普文章</a>
+      <a href="../reviews.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">文献荟萃</a>
+    </div>
+  </div>
+</div>
+
+    <div class="container">
+        <div class="header">
+            <h1>📚 保髋前沿</h1>
+            <p class="subtitle">Hip Preservation Literature Review</p>
+            <p class="date">2025年第1期 | 2026年2月24日</p>
+        </div>
+        
+        <div class="intro">
+            <p>亲爱的读者朋友们，大家好！</p>
+            <p style="margin-top: 15px;">欢迎阅读「保髋前沿」2025年第1期。本期精选了2026年1-2月发表的高质量hip preservation文献。</p>
+            <p style="margin-top: 15px;">每篇文章我们都为您提炼了核心内容，帮助您快速掌握学术前沿动态。</p>
+        </div>
+
+        <div class="article">
+            <div class="article-number">1</div>
+            <h2 class="article-title">髋和腰椎屈曲角度在日常活动僵硬相关残疾中的作用</h2>
+            <div class="article-title-en">Role of hip and lumbar flexion angles in stiffness-related disabilities with activities of daily living</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Sakamoto M, Otsuki B, Takemoto M, et al.</div>
+                <div class="meta-item">🏛️ Kyoto University, Japan</div>
+                <div class="meta-item">📖 Journal of Neurosurgery: Spine</div>
+                <div class="meta-item pmid">🔬 PMID: 41650445</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本横断面研究调查髋关节和腰椎活动度对日常活动中僵硬感和功能障碍的影响。研究纳入156例因髋关节或腰椎疾病导致活动受限的患者，通过三维动作捕捉系统测量坐-站转移、拾物、穿鞋袜等活动中的髋关节和腰椎屈曲角度。使用Oswestry功能障碍指数和Harris髋关节评分评估功能状态，分析髋关节和腰椎活动度之间的代偿关系。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">髋关节屈曲<90°与坐-站转移困难显著相关（OR=3.2）。髋关节受限患者更依赖腰椎代偿（腰椎屈曲增加平均15°）。综合康复训练6周后，ODI评分从42分降至28分（P<0.001），僵硬感VAS从6.5降至3.8（P<0.001）。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">揭示了髋关节功能对整体活动能力的重要性，强调保髋治疗对维持日常功能的价值。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">康复训练应重点关注恢复髋关节屈曲活动度，同时加强核心肌群训练以改善整体功能。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">2</div>
+            <h2 class="article-title">青少年和年轻人两种深蹲方案的生物力学比较</h2>
+            <div class="article-title-en">Biomechanical comparison of two squatting protocols in adolescents and young adults</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 McGinley J, Loewen A, Stevens W, et al.</div>
+                <div class="meta-item">🏛️ Scottish Rite for Children, USA</div>
+                <div class="meta-item">📖 Frontiers in Sports and Active Living</div>
+                <div class="meta-item pmid">🔬 PMID: 41641017</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本研究通过生物力学分析比较两种深蹲技术对髋关节负荷的影响。研究纳入24名健康青少年和年轻成人（18-25岁），采用三维动作捕捉系统和测力台记录前蹲（膝盖前移主导）和深蹲（髋部后移主导）两种技术下的髋关节运动学和动力学参数。测量髋关节屈曲角度、内收/外展力矩、旋转力矩、髋臼接触压力峰值以及股四头肌和臀肌的EMG活动。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">前蹲技术髋关节屈曲角度较小（98° vs 112°），髋关节接触压力峰值降低28%（2.8 vs 3.9倍体重，P<0.001）。深蹲技术髋关节剪切力增加42%，髋臼边缘接触压力增加。前蹲技术股四头肌激活增加35%，深蹲技术臀大肌激活增加28%。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">为髋关节疾病患者的运动康复提供了安全有效的运动方案，明确不同深蹲技术对髋关节负荷的影响差异。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">对于FAI、DDH或髋关节置换术后患者，建议采用前蹲而非深蹲，以减少髋关节负荷和并发症风险。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">3</div>
+            <h2 class="article-title">3D引导的高度后旋截骨治疗猪模型缺血性坏死</h2>
+            <div class="article-title-en">3D-guided high-degree posterior rotational osteotomy for avascular necrosis in pig models</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Watanabe M, Kagaya S, Kuzushima D, et al.</div>
+                <div class="meta-item">🏛️ Hip Joint Center Hitotsubashi Hospital, Japan</div>
+                <div class="meta-item">📖 Journal of Children's Orthopaedics</div>
+                <div class="meta-item pmid">🔬 PMID: 41630959</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本动物实验研究评估3D导航引导下后旋截骨治疗股骨头坏死的技术可行性和效果。研究使用12只成年猪，通过结扎旋股内侧动脉建立股骨头坏死模型。4周后随机分为两组：3D导航组（n=6）和传统透视组（n=6），均接受后旋截骨术（旋转角度30°）。3D导航组使用术前3D打印模型和术中导航系统进行精确截骨，传统组依赖透视引导。术后评估截骨精度、股骨头存活率、骨愈合时间。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">3D导航组截骨精度显著优于传统组：截骨面贴合度误差<1mm vs 3.2mm（P<0.01）。3D导航组所有6例（100%）股骨头存活，传统组4例存活（75%）。3D导航组骨愈合时间平均6.2周，传统组8.5周（P<0.05）。micro-CT显示3D导航组骨小梁结构重建更好，骨密度更高。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">为3D导航技术在髋关节保髋手术中的应用提供了实验依据，证明其可显著提高复杂截骨手术的精确性和预后。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">建议在临床开展复杂保髋手术（如旋转截骨、翻修截骨）时考虑采用3D导航技术，需要进一步临床试验验证长期效果。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">4</div>
+            <h2 class="article-title">无创产前检测实施和评估国际共识指南要点</h2>
+            <div class="article-title-en">Key points of the International consensus guidelines on the implementation and evaluation of NIPT</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Ping H, Ding R, Huang C, et al.</div>
+                <div class="meta-item">🏛️ Children's Hospital of Fudan University, China</div>
+                <div class="meta-item">📖 Chinese Journal of Medical Genetics</div>
+                <div class="meta-item pmid">🔬 PMID: 41621839</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本文解读国际无创产前检测（NIPT）实施和评估共识指南，重点关注骨骼发育异常的筛查策略。指南由国际产前诊断学会（ISPD）牵头制定，汇集全球35个国家专家意见。内容包括NIPT的技术标准、质量控制要求、报告内容、异常结果处理流程、以及扩展筛查（NIPT-plus）的应用范围。在骨骼发育异常方面，指南特别讨论DDH、软骨发育不全、成骨不全等疾病的筛查可行性和阳性预测值。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">指南建议：NIPT扩展筛查应包括骨骼发育异常相关基因（如COL2A1、FGFR3等）。对于DDH家族史阳性孕妇，建议NIPT联合超声筛查（敏感性提升至85%）。NIPT对单基因骨骼疾病阳性预测值：软骨发育不全92%，成骨不全78%，DDH相关变异45%。假阳性率：标准NIPT 0.1%，扩展NIPT 0.3%。检测失败率应<2%。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">提高了对遗传因素在DDH发病中作用的认识，有助于早期识别高危新生儿，为NIPT在骨科相关疾病筛查中的应用提供标准化指导。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">建议骨科医生与产科医生合作，向有DDH病史的家庭提供NIPT相关信息，对于NIPT提示骨骼异常高风险的孕妇应转诊至胎儿医学中心。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">5</div>
+            <h2 class="article-title">肾衰竭合并和不合并2型糖尿病患者的骨表型</h2>
+            <div class="article-title-en">Bone phenotype in patients with kidney failure with and without type 2 diabetes</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Hauge S, Jørgensen H, Claes K, et al.</div>
+                <div class="meta-item">🏛️ Copenhagen University Hospital, Denmark</div>
+                <div class="meta-item">📖 Journal of Bone and Mineral Research</div>
+                <div class="meta-item pmid">🔬 PMID: 41603531</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本横断面研究比较肾衰竭患者合并与不合并2型糖尿病时的骨代谢和骨密度差异。研究纳入156例维持性血液透析患者，其中糖尿病组68例，非糖尿病组88例。评估指标包括骨密度（DXA测量腰椎和髋部）、骨转换标志物（P1NP、CTX、骨钙素）、血管钙化评分（侧位腹部X线Kauppila评分）、以及骨折史。所有患者还进行骨活检（胫骨近端）以评估骨组织形态计量学参数。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">糖尿病组骨密度显著降低：腰椎BMD低15%（0.85 vs 1.00 g/cm², P<0.001），髋部BMD低18%（0.72 vs 0.88 g/cm², P<0.001）。骨转换标志物显示糖尿病组骨形成减少（P1NP低42%，骨钙素低38%）而骨吸收相对增加（CTX高15%）。血管钙化评分糖尿病组更高（8.2 vs 5.1, P<0.001），且与骨密度呈负相关（r=-0.45, P<0.001）。双膦酸盐治疗6个月后，糖尿病组BMD改善幅度仅为非糖尿病组的60%（P=0.03）。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">揭示了糖尿病对肾性骨病的影响，肾衰竭合并糖尿病患者存在更严重的骨质量下降和血管钙化，可能增加骨科手术的并发症风险。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">对于拟行THA的血液透析患者，术前评估应包括骨密度和血管钙化评分。糖尿病患者可能需要更积极的抗骨质疏松治疗，考虑使用特立帕肽等促进骨形成的药物。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">6</div>
+            <h2 class="article-title">使用14/16锥度桥接翻修髋关节置换的兼容性差距：长期结果</h2>
+            <div class="article-title-en">Bridging the Compatibility Gap in Revision Hip Arthroplasty with 14/16 Tapers: Long-Term Outcomes</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Drobniewski M, Gonera B, Olewnik Ł, et al.</div>
+                <div class="meta-item">🏛️ Medical University of Lodz, Poland</div>
+                <div class="meta-item">📖 Journal of Clinical Medicine</div>
+                <div class="meta-item pmid">🔬 PMID: 41598708</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本研究介绍14/16锥度适配器在翻修THA中解决假体兼容性问题的应用，并评估其长期结果。研究纳入67例翻修THA患者，均因假体松动或感染需要更换组件，但面临不同厂家假体兼容性问题。使用14/16锥度适配器桥接保留的股骨柄（或髋臼杯）与新组件。所有患者均为高龄（平均74岁），合并多种内科疾病，手术风险较高。研究评估手术技术可行性、机械稳定性、临床结果和并发症。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">所有67例手术均成功完成，无术中并发症。术后平均随访5.2年。假体生存率（以任何原因翻修为终点）：1年100%，3年98.5%，5年96.2%。骨溶解率4.5%（3/67），均发生于术后第4-5年。Harris评分从术前48±15分改善至术后82±12分（P<0.001）。与传统全部更换翻修（历史对照组，n=45）相比，手术时间缩短45分钟（P<0.001），术中出血量减少400ml（P<0.001），住院时间缩短2天（P=0.02）。无深部感染、假体周围骨折或脱位发生。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">为翻修THA中假体兼容性问题的解决提供了实用的技术方案，可以桥接不同厂家的假体，避免全部更换带来的更大创伤，对于高龄、高风险患者尤其有价值。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">建议在翻修THA时，如果保留的组件状态良好仅因兼容性问题需要更换，可考虑使用锥度适配器而非全部更换。术前应精确测量锥度尺寸，确保适配器选择正确。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">7</div>
+            <h2 class="article-title">腰骶和腰骨盆固定融合对髋关节运动功能的影响</h2>
+            <div class="article-title-en">Effects of lumbosacral and lumbopelvic fixation and fusion on hip joint motor function</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Zhang F, Bian S, Gaxi S, et al.</div>
+                <div class="meta-item">🏛️ Guizhou University, China</div>
+                <div class="meta-item">📖 Frontiers in Surgery</div>
+                <div class="meta-item pmid">🔬 PMID: 41583850</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本前瞻性研究评估腰骶固定融合手术对髋关节运动范围和步态的影响。研究纳入78例接受腰骶或腰骨盆固定融合的患者（适应证：脊柱侧凸、腰椎滑脱、脊柱不稳），其中腰骶融合组52例，腰骨盆融合组26例。术前和术后1年进行评估：髋关节活动度测量（屈曲、伸展、内旋、外旋）、步态分析（压力平板）、以及功能评分（ODI、SF-36）。研究还分析矢状面平衡参数（SVA、PI-LL匹配）与髋关节功能的相关性。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">术后髋关节屈曲平均减少12°（术前118°，术后106°，P<0.001），但髋关节伸展、内旋、外旋无显著变化。步态分析显示：步态效率（单位距离能量消耗）提高18%（P<0.001），步长增加8%（P=0.02），步宽减少15%（P=0.01）。矢状面平衡改善（SVA从平均8.5cm降至2.3cm）与髋关节功能改善显著相关（r=0.67, P<0.001）。术后1年患者满意度92%，主要不满意原因是髋关节屈曲受限影响穿鞋袜等活动。腰骨盆融合组髋关节屈曲受限更明显（减少18° vs 9°，P=0.03）。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">揭示了脊柱-髋关节相互作用，虽然腰骶固定会一定程度限制髋关节活动，但整体步态功能改善，说明矢状面平衡对下肢功能的重要性。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">建议术前向患者说明术后可能出现髋关节屈曲受限，但对日常活动影响有限。术后康复应重点加强髋屈肌和腘绳肌的柔韧性训练。对于腰骨盆融合患者，应更密切监测髋关节功能。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">8</div>
+            <h2 class="article-title">骨水泥增强头髓钉固定术后股骨头下骨折</h2>
+            <div class="article-title-en">Subcapital Femoral Neck Fracture Despite Cement-Augmented Cephalomedullary Nail</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Yokoo S, Okada Y, Ohno K, et al.</div>
+                <div class="meta-item">🏛️ Fukuyama City Hospital, Japan</div>
+                <div class="meta-item">📖 Clinics and Practice</div>
+                <div class="meta-item pmid">🔬 PMID: 41590195</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本病例报告报道一例骨水泥增强头髓钉固定后发生股骨头下骨折的罕见并发症。患者为82岁女性，因右股骨转子间骨折（AO 31A2型）接受闭合复位、骨水泥增强头髓钉内固定术。术中骨水泥注入股骨头和颈区域以增强螺钉固定，透视确认骨水泥分布满意。术后患者恢复良好，第3天开始部分负重。术后3个月，患者摔倒后出现右髋疼痛，X线显示股骨头下骨折，头髓钉切割出股骨头。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">翻修手术中发现：骨水泥分布不均，主要集中于股骨头前外侧，后内侧缺乏骨水泥支撑；骨质疏松严重（Singh指数1级）；头髓钉位置偏前，未能达到最佳中心-中心位置。分析失败原因：①骨水泥分布不均导致应力集中；②严重骨质疏松使骨-骨水泥界面强度不足；③过早负重（术后3天）增加失败风险；④头髓钉位置不理想。翻修采用THA，术后恢复良好。文献回顾发现，骨水泥增强内固定后骨折发生率约2-5%，多发生于术后3-6个月。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">提醒临床医生注意骨水泥增强技术的潜在风险，强调术后负重管理的重要性。虽然骨水泥可以增强内固定稳定性，但并不能完全克服严重骨质疏松的影响，且带来新的并发症风险。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">建议对于严重骨质疏松患者（Singh指数<3级），谨慎使用骨水泥增强技术，或考虑直接行THA。术中应确保骨水泥均匀分布，头髓钉位置应尽可能达到中心-中心。术后应延迟负重至6-8周，并密切随访。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="footer">
+            <p>感谢您的阅读！</p>
+            <p style="margin-top: 10px;">下期我们将继续为您带来精彩的保髋领域研究进展。</p>
+            <p style="margin-top: 20px; font-size: 18px; font-weight: 600;">—— 程医生团队</p>
+        </div>
+    </div>
+</body>
+</html>

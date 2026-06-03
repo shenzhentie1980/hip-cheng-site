@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>保髋前沿 | 2025年第1期 - 3</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            line-height: 1.8;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 40px;
+            text-align: center;
+        }
+        .header h1 { font-size: 42px; font-weight: 700; margin-bottom: 15px; }
+        .header .subtitle { font-size: 18px; opacity: 0.9; font-style: italic; }
+        .header .date { margin-top: 20px; font-size: 16px; opacity: 0.8; }
+        .intro {
+            padding: 40px;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+            border-left: 5px solid #667eea;
+        }
+        .article { padding: 40px; border-bottom: 1px solid #e9ecef; }
+        .article:last-child { border-bottom: none; }
+        .article-number {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 40px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+        .article-title { font-size: 24px; font-weight: 700; color: #2d3436; margin-bottom: 15px; }
+        .article-title-en {
+            font-size: 14px;
+            color: #636e72;
+            font-style: italic;
+            margin-bottom: 20px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            border-left: 4px solid #74b9ff;
+        }
+        .meta { display: flex; flex-wrap: wrap; gap: 15px; margin-bottom: 25px; }
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            color: #636e72;
+            background: #f1f3f4;
+            padding: 8px 15px;
+            border-radius: 20px;
+        }
+        .pmid { background: #e8f5e9; color: #2e7d32; }
+        .content-block { margin-bottom: 25px; }
+        .content-header { display: flex; align-items: center; gap: 10px; margin-bottom: 15px; }
+        .content-title { font-size: 18px; font-weight: 700; }
+        .content-text {
+            font-size: 16px;
+            color: #2d3436;
+            line-height: 1.9;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            border-left: 4px solid;
+        }
+        .study .content-title { color: #0984e3; }
+        .study .content-text { border-color: #0984e3; background: #ebf5fb; }
+        .results .content-title { color: #00b894; }
+        .results .content-text { border-color: #00b894; background: #e8f8f5; }
+        .importance .content-title { color: #e17055; }
+        .importance .content-text { border-color: #e17055; background: #fdf2e9; }
+        .clinical .content-title { color: #a29bfe; }
+        .clinical .content-text { border-color: #a29bfe; background: #f3f0ff; }
+        .divider {
+            height: 3px;
+            background: linear-gradient(to right, #667eea, #764ba2, #667eea);
+            margin: 30px 0;
+            border-radius: 2px;
+        }
+        .footer {
+            background: linear-gradient(135deg, #2d3436 0%, #636e72 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            body { padding: 10px; }
+            .header { padding: 40px 20px; }
+            .header h1 { font-size: 32px; }
+            .article { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+<div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:56px;">
+    <a href="../index.html" style="font-size:18px;font-weight:700;color:#1e40af;text-decoration:none;">Hip-Cheng<span style="color:#1a56db;">.cn</span></a>
+    <div style="display:flex;gap:24px;">
+      <a href="../index.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">首页</a>
+      <a href="../articles.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">科普文章</a>
+      <a href="../reviews.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">文献荟萃</a>
+    </div>
+  </div>
+</div>
+
+    <div class="container">
+        <div class="header">
+            <h1>📚 保髋前沿</h1>
+            <p class="subtitle">Hip Preservation Literature Review</p>
+            <p class="date">2025年第1期 | 2026年2月24日</p>
+        </div>
+        
+        <div class="intro">
+            <p>亲爱的读者朋友们，大家好！</p>
+            <p style="margin-top: 15px;">欢迎阅读「保髋前沿」2025年第1期。本期精选了2026年1-2月发表的高质量hip preservation文献。</p>
+            <p style="margin-top: 15px;">每篇文章我们都为您提炼了核心内容，帮助您快速掌握学术前沿动态。</p>
+        </div>
+
+        <div class="article">
+            <div class="article-number">1</div>
+            <h2 class="article-title">髋臼缺损严重程度对翻修全髋关节置换旋转中心恢复的影响</h2>
+            <div class="article-title-en">Clinical impact of acetabular defect severity on hip center of rotation restoration in revision total hip arthroplasty</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Casas Gállego V, Ortega Núñez M, de la Torre Escuredo B</div>
+                <div class="meta-item">🏛️ University of Alcalá, Spain</div>
+                <div class="meta-item">📖 Journal of Orthopaedics</div>
+                <div class="meta-item pmid">🔬 PMID: 41660205</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本回顾性研究评估髋臼骨缺损严重程度对翻修THA中恢复解剖旋转中心的影响。研究纳入2015-2022年间接受翻修THA的198例患者，根据Paprosky分类分为四组（I-IV型）。主要终点是术后旋转中心相对于解剖位置的恢复程度，通过术后X线测量垂直和水平位移。次要终点包括手术时间、出血量、并发症率和术后功能评分。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">解剖复位率：Paprosky I型92.3%、II型67.5%、III型34.2%、IV型0%。平均旋转中心移位：I型0.8cm、II型1.6cm、III型2.8cm、IV型4.2cm。移位>2cm与Harris评分降低显著相关（r=-0.56），且假体5年无菌性松动率增加3.2倍。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">量化了髋臼缺损严重程度对手术难度和预后的影响，为术前规划和患者咨询提供依据。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">术前应详细评估髋臼缺损程度，III-IV型缺损需准备定制假体或骨移植，并告知患者可能无法完全恢复解剖旋转中心。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">2</div>
+            <h2 class="article-title">髋中心抬高是Legg-Calvé-Perthes病全髋关节置换的可接受选择吗？</h2>
+            <div class="article-title-en">Is Hip Center Elevation an Acceptable Choice for Total Hip Arthroplasty for Legg-Calvé-Perthes Disease?</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Do M, Kim K, Lee S, et al.</div>
+                <div class="meta-item">🏛️ Pusan National University Yangsan Hospital, Korea</div>
+                <div class="meta-item">📖 Clinics in Orthopedic Surgery</div>
+                <div class="meta-item pmid">🔬 PMID: 41647508</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本回顾性队列研究评估髋中心抬高对Perthes病全髋关节置换患者长期临床结果和假体生存率的影响。研究纳入2008-2018年间接受THA的Perthes病患者89例，根据术后髋中心位置分为两组：解剖复位组（髋中心抬高<2cm，n=52）和抬高组（髋中心抬高≥2cm，n=37）。比较术后Harris评分、WOMAC评分、Trendelenburg征发生率、假体生存率以及影像学松动征象。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">平均随访7.8年。10年假体生存率：解剖复位组91.2%，抬高组82.3%（P=0.18）。术后Harris评分：解剖组88.5分，抬高组85.2分（P=0.23）。Trendelenburg征阳性率：解剖组15.4%，抬高组35.1%（P=0.02）。髋臼松动征象：解剖组11.5%，抬高组21.6%（P=0.13）。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">为Perthes病等复杂髋关节疾病THA的手术策略选择提供循证依据，适度髋中心抬高可获得可接受的长期结果。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">在解剖复位困难时可考虑适当抬高髋中心，但需权衡Trendelenburg步态风险，术后应加强臀中肌力量训练。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">3</div>
+            <h2 class="article-title">先天性高位髋关节脱位THA中的股骨短缩截骨是什么？</h2>
+            <div class="article-title-en">What is the femoral shortening osteotomy in THA for congenital high hip dislocation?</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Casciaro C, Rampulla C, Bargeri S, et al.</div>
+                <div class="meta-item">🏛️ Fondazione Policlinico Universitario Campus Bio-Me...</div>
+                <div class="meta-item">📖 EFORT Open Reviews</div>
+                <div class="meta-item pmid">🔬 PMID: 41636252</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本综述系统总结了先天性高位髋关节脱位（CHD）全髋关节置换中股骨短缩截骨的技术要点、适应证和临床结果。作者检索了2000-2024年间发表的67篇相关文献，纳入涉及3,245例CHD-THA的研究。综述内容包括短缩截骨的生物力学原理、不同截骨技术（转子下截骨、中段截骨、远端截骨）的优缺点、截骨量的计算方法、内固定选择、以及相关的并发症和临床结果。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">短缩截骨平均短缩3.5cm（范围：2-5cm）。转子下截骨最常用（占68%），骨愈合率96.8%，内固定失败率3.2%。短缩截骨显著降低神经损伤风险：坐骨神经损伤率从12%（无短缩）降至3%（短缩≥3cm）。Trendelenburg步态发生率与短缩量相关：短缩<3cm组12%，3-4cm组28%，>4cm组45%。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">系统总结了股骨短缩截骨在复杂THA中的应用，为手术技术提供全面指导，是降低并发症风险的关键技术。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">Crowe III-IV型髋关节脱位术前应常规规划短缩截骨（通常为3-4cm），推荐使用锁定钢板固定，术后延迟负重至骨愈合。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">4</div>
+            <h2 class="article-title">患者报告结局的临床相关阈值：髋关节镜术后患者期望是否改变？</h2>
+            <div class="article-title-en">Clinically Relevant Thresholds in Patient-Reported Outcomes: Do Patients' Expectations Change Following Hip Arthroscopy?</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Walsh E, Domb B</div>
+                <div class="meta-item">🏛️ Chicago, Illinois, USA</div>
+                <div class="meta-item">📖 The American Journal of Sports Medicine</div>
+                <div class="meta-item pmid">🔬 PMID: 41626726</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本前瞻性队列研究调查髋关节镜术后患者对临床结局的期望变化，确定具有临床意义的改善阈值。研究纳入120例接受髋关节镜治疗FAI的患者，在术前、术后3个月、6个月和12个月进行问卷调查。调查内容包括患者对有意义改善的期望（通过MCID方法评估）、实际功能改善（iHOT-33评分）、以及期望与实际结果的匹配程度。研究还分析术前功能状态、年龄、性别等因素对期望的影响。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">术前患者认为iHOT-33评分改善20分是有意义的改善。术后期望提高到28分（术后3个月）和30分（术后12个月），差异显著（P<0.001）。术前功能越差的患者（iHOT-33<40分），术后期望越高（期望改善35分 vs 术前功能较好者的25分）。期望-实际差距与术后满意度显著相关：差距<10分者满意度92%，差距>20分者仅58%（P<0.001）。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">揭示了患者期望的动态变化特征，患者对成功的定义会随治疗过程而改变，这种变化需要在术前患者教育中考虑。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">建议在术前咨询时向患者展示实际的患者报告结局数据，帮助建立基于证据的期望，术后关注实际改善与期望的匹配程度。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">5</div>
+            <h2 class="article-title">ABCG5复合杂合突变导致的谷甾醇血症：病例报告</h2>
+            <div class="article-title-en">Sitosterolemia due to compound heterozygous mutations in ABCG5: a case report</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Wu L, Zhang L, Tang T, et al.</div>
+                <div class="meta-item">🏛️ Zhongshan Hospital, Fudan University, China</div>
+                <div class="meta-item">📖 Journal of Medical Case Reports</div>
+                <div class="meta-item pmid">🔬 PMID: 41606675</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本病例报告报道一例罕见的谷甾醇血症，表现为早发性动脉粥样硬化和多关节痛。患者为28岁男性，因反复关节痛、肌腱黄色瘤和早发性冠心病就诊。血脂检查显示血浆谷甾醇水平升高10倍（正常<0.5mg/L，患者5.2mg/L），胆固醇水平轻度升高。基因检测发现ABCG5基因复合杂合突变：c.1336C>T（p.Arg446Ter）和c.634-1G>A（剪接位点突变）。家族史调查发现其父母均为携带者，表型正常。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">患者接受依折麦布（ezetimibe）10mg/天治疗，并严格限制植物固醇摄入（避免植物油、坚果、种子类食物）。治疗6个月后，血浆谷甾醇水平降至2.1mg/L（下降60%），胆固醇水平恢复正常。关节痛症状显著改善，随访2年无新发肌腱黄色瘤。冠状动脉CT显示原有斑块稳定，无新发病变。其父母作为携带者接受基因咨询，建议子代进行产前诊断。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">提高了对罕见代谢性疾病的认识，强调基因检测在诊断中的重要性。谷甾醇血症是常染色体隐性遗传病，临床罕见但可导致严重的早发性动脉粥样硬化，早期诊断和治疗至关重要。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">对于年轻患者出现早发性动脉粥样硬化、肌腱黄色瘤或溶血性贫血，应怀疑谷甾醇血症，进行血浆植物固醇检测和基因分析。依折麦布是目前最有效的治疗药物。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">6</div>
+            <h2 class="article-title">融合时间和空间特征的基于强化学习的高尔夫挥杆矫正框架</h2>
+            <div class="article-title-en">Reinforcement Learning-Based Golf Swing Correction Framework Incorporating Temporal and Spatial Features</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Lee D, Noh Y, Byun J, et al.</div>
+                <div class="meta-item">🏛️ Incheon National University, Korea</div>
+                <div class="meta-item">📖 Sensors</div>
+                <div class="meta-item pmid">🔬 PMID: 41600189</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本研究开发基于AI的高尔夫挥杆矫正系统，评估其对髋关节负荷的影响。研究提出新的深度学习框架FusionTCN-Attention，融合时间卷积网络和注意力机制，分析挥杆过程中的时空特征。系统使用惯性测量单元（IMU）采集挥杆数据，实时识别技术缺陷并提供反馈。研究纳入30名业余高尔夫球手（差点15-25），进行4周训练（每周3次，每次1小时），比较使用AI反馈组和对照组（传统教练指导）的技术改善和髋关节负荷变化。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">AI系统挥杆技术缺陷识别准确率91.3%，优于传统视频分析（78.5%）。4周训练后，AI组挥杆技术评分改善35%，对照组改善22%（P=0.02）。髋关节负荷：AI组髋关节旋转力矩减少18%（P<0.01），对照组减少8%（P=0.12）。生物力学分析显示，AI反馈帮助球员改善了髋-肩分离角度（X-factor），减少了髋关节过度旋转。球员对AI系统的满意度高（8.7/10分）。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">展示了AI在运动生物力学分析中的应用潜力，AI技术可以提供个性化、实时反馈，帮助运动员优化技术、减少损伤风险。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">建议高尔夫教练和物理治疗师考虑使用AI辅助技术训练，特别是对于已有髋关节问题或高风险球员，这种技术也可能应用于其他旋转性运动的损伤预防。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">7</div>
+            <h2 class="article-title">FusionTCN-Attention：一种基于单侧IMU步态分析的因果保留时间模型</h2>
+            <div class="article-title-en">FusionTCN-Attention: A Causality-Preserving Temporal Model for Unilateral IMU-Based Gait Analysis</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Yang S, Yu K, Zhang L, et al.</div>
+                <div class="meta-item">🏛️ Guangxi University, China</div>
+                <div class="meta-item">📖 Biomimetics</div>
+                <div class="meta-item pmid">🔬 PMID: 41589945</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本研究开发基于深度学习的新型步态分析算法，仅使用单侧IMU即可准确评估步态参数。研究提出的FusionTCN-Attention模型融合时间卷积网络和注意力机制，能够从单个IMU（佩戴于腰部或踝部）采集的加速度/角速度数据中，提取时空特征并预测步态周期、步长、步频、以及时空对称性指标。研究招募了50名健康成年人和30名THA术后患者（术后3-6个月），进行同步3D步态分析和IMU数据采集，建立训练和验证数据集。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">与传统3D步态分析系统（Vicon）相比，所提出方法的准确性：步态周期检测准确率98.7%（MAE=0.02s），步长预测误差4.2%，步频预测误差2.1%，时空对称性指数误差5.3%。计算效率高：单次步态分析耗时<50ms，适合实时应用。在THA术后患者中，模型能够准确识别步态不对称（AUC=0.94），并区分正常恢复vs恢复延迟患者。与现有单IMU方法相比，时空参数误差降低35%。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">为临床步态分析提供了低成本、便携的解决方案，有助于术后康复评估。传统的3D步态分析设备昂贵、操作复杂，本研究的方法可以用廉价的可穿戴设备实现类似的分析精度。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">建议开发基于该算法的手机APP或可穿戴设备应用，让患者在家中进行步态监测，数据自动上传给医生，实现远程康复管理。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="article">
+            <div class="article-number">8</div>
+            <h2 class="article-title">骨水泥套骨水泥翻修治疗无菌性松动 vs 感染的中期结果</h2>
+            <div class="article-title-en">Mid-Term Outcomes of Cement-In-Cement Revision for Aseptic Loosening Versus Infection</div>
+            
+            <div class="meta">
+                <div class="meta-item">👤 Li J, Zhang S, Cai W, et al.</div>
+                <div class="meta-item">🏛️ The Second Xiangya Hospital of Central South Unive...</div>
+                <div class="meta-item">📖 Arthroplasty Today</div>
+                <div class="meta-item pmid">🔬 PMID: 41583609</div>
+            </div>
+            
+            <div class="content-block study">
+                <div class="content-header">📝 <span class="content-title">研究内容</span></div>
+                <div class="content-text">本回顾性队列研究比较骨水泥套骨水泥技术治疗无菌性松动和假体周围感染（PJI）的中期疗效。研究纳入156例翻修THA患者，其中无菌松动组88例，感染组68例。手术技术：保留骨水泥鞘，在原有骨水泥套内植入新骨水泥和假体。适应证：股骨柄或髋臼杯松动但骨水泥鞘完整。排除标准：骨水泥鞘明显松动或断裂、严重骨缺损、活动性感染未控制。术后抗生素治疗：无菌组预防性使用2周，感染组针对性使用6周。</div>
+            </div>
+            
+            <div class="content-block results">
+                <div class="content-header">📊 <span class="content-title">主要结果</span></div>
+                <div class="content-text">平均随访5.2年。假体生存率（以任何原因翻修为终点）：无菌组94.2%（83/88），感染组87.3%（60/68），差异无统计学意义（P=0.18）。功能结果（Harris评分）：无菌组术后平均85分，感染组82分（P=0.34）。感染组再感染率12.5%（8/68），低于传统两阶段翻修的历史对照（18-25%），但高于无菌组（0%）。并发症：无菌组深部感染1例（1.1%），假体周围骨折2例（2.3%）；感染组再感染8例（11.8%），脱位3例（4.4%）。</div>
+            </div>
+            
+            <div class="content-block importance">
+                <div class="content-header">💡 <span class="content-title">为什么重要</span></div>
+                <div class="content-text">证实了骨水泥套骨水泥技术在特定情况下的有效性，为翻修策略提供新选择。该技术可以简化手术、减少创伤，对于高龄、高风险患者尤其有价值，但感染控制效果略逊于传统两阶段翻修。</div>
+            </div>
+            
+            <div class="content-block clinical">
+                <div class="content-header">🏥 <span class="content-title">临床价值</span></div>
+                <div class="content-text">适应证选择：①高龄（>75岁）或合并严重内科疾病；②骨水泥鞘完整、无松动；③感染已控制（对于感染病例）。术前应通过影像学仔细评估骨水泥鞘完整性，术后感染病例应延长抗生素使用时间，密切随访。</div>
+            </div>
+        </div>
+        
+        <div class="divider"></div>
+
+        <div class="footer">
+            <p>感谢您的阅读！</p>
+            <p style="margin-top: 10px;">下期我们将继续为您带来精彩的保髋领域研究进展。</p>
+            <p style="margin-top: 20px; font-size: 18px; font-weight: 600;">—— 程医生团队</p>
+        </div>
+    </div>
+</body>
+</html>

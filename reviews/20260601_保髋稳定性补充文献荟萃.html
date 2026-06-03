@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026年4月 PubMed 保髋稳定性补充文献荟萃</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+    
+    :root {
+        --primary: #1a5276;
+        --primary-light: #2e86ab;
+        --accent: #c0392b;
+        --accent-soft: #e74c3c;
+        --bg: #f8f9fa;
+        --card-bg: #ffffff;
+        --text: #2c3e50;
+        --text-light: #5d6d7e;
+        --border: #e0e6ed;
+        --shadow: 0 2px 8px rgba(26, 82, 118, 0.08);
+        --shadow-hover: 0 8px 24px rgba(26, 82, 118, 0.15);
+    }
+    
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    body {
+        font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.8;
+        padding-bottom: 60px;
+    }
+    
+    .header {
+        background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+        color: white;
+        padding: 50px 20px 40px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+    .header::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -20%;
+        width: 600px;
+        height: 600px;
+        background: rgba(255,255,255,0.03);
+        border-radius: 50%;
+    }
+    .header::after {
+        content: '';
+        position: absolute;
+        bottom: -30%;
+        left: -10%;
+        width: 400px;
+        height: 400px;
+        background: rgba(255,255,255,0.02);
+        border-radius: 50%;
+    }
+    .header-content { position: relative; z-index: 1; max-width: 900px; margin: 0 auto; }
+    .header-badge {
+        display: inline-block;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(10px);
+        padding: 6px 20px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+    .header h1 {
+        font-family: 'Noto Serif SC', serif;
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 12px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    .header-meta {
+        font-size: 15px;
+        opacity: 0.9;
+        font-weight: 300;
+    }
+    .header-divider {
+        width: 60px;
+        height: 3px;
+        background: rgba(255,255,255,0.5);
+        margin: 20px auto 0;
+        border-radius: 2px;
+    }
+    
+    .container { max-width: 900px; margin: 0 auto; padding: 0 20px; }
+    
+    .stats-bar {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: -25px;
+        position: relative;
+        z-index: 2;
+    }
+    .stat-item {
+        background: var(--card-bg);
+        padding: 16px 30px;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        min-width: 120px;
+    }
+    .stat-number {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--primary);
+        line-height: 1;
+    }
+    .stat-label {
+        font-size: 13px;
+        color: var(--text-light);
+        margin-top: 4px;
+    }
+    
+    .article-card {
+        background: var(--card-bg);
+        border-radius: 16px;
+        padding: 32px;
+        margin: 24px 0;
+        box-shadow: var(--shadow);
+        transition: all 0.3s ease;
+        border: 1px solid var(--border);
+    }
+    .article-card:hover {
+        box-shadow: var(--shadow-hover);
+        transform: translateY(-2px);
+    }
+    .article-header {
+        margin-bottom: 20px;
+        padding-bottom: 16px;
+        border-bottom: 2px solid var(--bg);
+    }
+    .article-number {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--primary), var(--primary-light));
+        color: white;
+        font-size: 13px;
+        font-weight: 700;
+        padding: 4px 14px;
+        border-radius: 20px;
+        margin-bottom: 12px;
+    }
+    .article-title {
+        font-family: 'Noto Serif SC', serif;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--primary);
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+    .article-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        font-size: 14px;
+        color: var(--text-light);
+        align-items: center;
+    }
+    .meta-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+    .meta-icon {
+        width: 18px;
+        height: 18px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: var(--bg);
+        border-radius: 4px;
+        font-size: 11px;
+    }
+    .pmid-badge {
+        background: var(--accent-soft);
+        color: white;
+        padding: 2px 10px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+    .tier-badge {
+        padding: 2px 10px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 600;
+        color: white;
+    }
+    .tier-Aplus { background: #27ae60; }
+    .tier-A { background: #2980b9; }
+    .tier-B { background: #8e44ad; }
+    .tier-BC { background: #7f8c8d; }
+    
+    .article-body {
+        font-size: 15px;
+        color: var(--text);
+        text-align: justify;
+    }
+    .article-body p {
+        margin-bottom: 12px;
+    }
+    .article-body p:last-child {
+        margin-bottom: 0;
+    }
+    .article-body strong {
+        color: var(--primary);
+        font-weight: 600;
+    }
+    
+    .footer {
+        text-align: center;
+        padding: 40px 20px;
+        color: var(--text-light);
+        font-size: 13px;
+    }
+    .footer-divider {
+        width: 40px;
+        height: 2px;
+        background: var(--border);
+        margin: 0 auto 16px;
+        border-radius: 1px;
+    }
+    
+    @media (max-width: 768px) {
+        .header h1 { font-size: 24px; }
+        .stats-bar { gap: 12px; padding: 0 10px; }
+        .stat-item { padding: 12px 16px; min-width: auto; flex: 1; }
+        .stat-number { font-size: 22px; }
+        .article-card { padding: 20px; }
+        .article-title { font-size: 17px; }
+        .article-meta { font-size: 12px; gap: 8px; }
+    }
+</style>
+</head>
+<body>
+<div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:56px;">
+    <a href="../index.html" style="font-size:18px;font-weight:700;color:#1e40af;text-decoration:none;">Hip-Cheng<span style="color:#1a56db;">.cn</span></a>
+    <div style="display:flex;gap:24px;">
+      <a href="../index.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">首页</a>
+      <a href="../articles.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">科普文章</a>
+      <a href="../reviews.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">文献荟萃</a>
+    </div>
+  </div>
+</div>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="header-badge">🔭 补充荟萃 · Hip Preservation &amp; Stability</div>
+            <h1>2026年4月 保髋稳定性补充文献荟萃</h1>
+            <div class="header-meta">搜索范围：2026年4月1日 — 2026年4月30日 | 排除已收录的Osteotomy文献后精选16篇高相关度文献</div>
+            <div class="header-divider"></div>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-number">16</div>
+                <div class="stat-label">精选文献</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">6</div>
+                <div class="stat-label">核心期刊</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">30</div>
+                <div class="stat-label">天跨度</div>
+            </div>
+        </div>
+        
+        <main style="margin-top: 40px;">
+            <article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 1</div>
+        <div class="article-title">Survivorship of Femoroacetabular Impingement Surgery at Mean 10-Year Follow-up: A Prospective, Multicenter Cohort Study.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Nepple JJ, Hood H, Kim YJ et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>J Bone Joint Surg Am</span>
+            <span class="pmid-badge">PMID: 41973826</span>
+            <span class="tier-badge tier-Aplus">A+</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: Long-term outcomes of femoroacetabular impingement (FAI) surgery, particularly survivorship, are critical to guide treatment decision-making and patient counseling, yet only a limited number of studies have reported mid- to long-term survivorship. The purpose of this study was to report survivorship rates at a mean 10-year follow-up in a large, multicenter FAI surgery cohort and to identify clinical predictors of survivorship. METHODS: A prospective, multicenter cohort study assessed patients treated for FAI with hip arthroscopy or surgical dislocation from 2008 to 2012. At a minimum of 8 years, 362 hips (80.1%) had follow-up that permitted assessment of total hip arthroplasty (THA)-free survivorship. A Cox proportional-hazards model was developed to identify risk factors for T...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 2</div>
+        <div class="article-title">Does Hip Stability Influence Rates of Acetabular Remodeling Following Reduction of Idiopathic Developmental Hip Dysplasia? A Comparison of Closed Versus Open Reduction With and Without Ligamentum Teres Reconstruction.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Englert EG, Peabody T, Stokey P et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>J Pediatr Orthop</span>
+            <span class="pmid-badge">PMID: 41946457</span>
+            <span class="tier-badge tier-B/C">B/C</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: The purpose of this study is to compare acetabular remodeling rates in age and severity matched, idiopathic DDH patients undergoing closed reduction (CR) versus open reduction alone (OR) versus open reduction supplemented by ligamentum teres reconstruction (LTR) utilizing a suture button device. METHODS: Prospectively obtained data of patients who underwent open reduction with LTR were compared with historic cohorts of children 2.5 years or younger who underwent CR or OR. Acetabular index (AI) was measured on radiographs taken prior to reduction and on serial postoperative follow-ups. Monthly and yearly rates of AI change were calculated. Subgroup analysis of the prospective LTR cohort was performed to characterize how the rate of acetabular remodeling changes with increasing t...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 3</div>
+        <div class="article-title">Editorial Commentary: Capsule-Sparing Hip Arthroscopy: Preserving Stability Without Compromising Outcomes.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Zhang AL</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Arthroscopy</span>
+            <span class="pmid-badge">PMID: 42060463</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>Capsule-sparing techniques in hip arthroscopy including periportal and puncture capsulotomy aim to minimize disruption of the iliofemoral ligament while maintaining adequate visualization and treatment of intra-articular pathology. By limiting iatrogenic injury to the capsule, these approaches may offer advantages such as reduced scar tissue or adhesions, avoidance of need for capsular closure, and potentially faster recovery. Concerns remain regarding technical difficulty of these techniques and the ability to adequately visualize and maneuver in all cases. Current evidence suggests that capsule-sparing techniques can achieve comparable patient-reported outcomes to traditional interportal or T-capsulotomy techniques with capsule closure. Capsular management should therefore be individuali...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 4</div>
+        <div class="article-title">Introducing functional dysplasia: Dynamic pelvic mechanics during running reduce femoral head coverage.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Locks R, Guadagnin EC, Gonzalez FF et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>J Exp Orthop</span>
+            <span class="pmid-badge">PMID: 41988226</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>PURPOSE: To investigate the influence of peak contralateral pelvic drop and ipsilateral femoral adduction during running on traditional radiographic parameters of femoral head coverage. METHODS: This cross-sectional retrospective study included 19 patients (38 hips), 9 males and 10 females, with a mean age of 40 ± 10 years, all presenting with symptomatic unilateral femoroacetabular impingement. Participants underwent a three-dimensional running analysis and anteroposterior pelvic radiographs. Using specialised software, the femur and pelvis were rotated in the coronal plane based on the peak angles of contralateral pelvic drop and femoral adduction obtained from the biokinetic running analysis. After prior validation, traditional femoral head coverage parameters were assessed on both stan...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 5</div>
+        <div class="article-title">Arthroscopic Hip Remplissage Using a Greater Trochanter Autograft: Preserved Hip at 14 Years.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Felan NA, Bolia IK, Kruckeberg BM et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>JBJS Case Connect</span>
+            <span class="pmid-badge">PMID: 41990149</span>
+            <span class="tier-badge tier-B/C">B/C</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>CASE: A 21-year-old woman with a surgical history of 2 prior right hip surgeries presented with ongoing right hip pain. Radiographic findings demonstrated a labral tear, osteoarthritic changes, and cam over-resection. Arthroscopic iliotibial band autograft labral reconstruction and bony remplissage of the femoral defect using a greater trochanter autograft were performed. CONCLUSION: Arthroscopic bony hip remplissage is a viable treatment option for young patients who present after failed hip arthroscopy with cam over-resection.</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 6</div>
+        <div class="article-title">Increasing Procedural Volume and Economic Impact of Revision Total Hip Arthroplasty for Hip Instability in the United States.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Heo KY, Lee JD, Brito M et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>J Arthroplasty</span>
+            <span class="pmid-badge">PMID: 41967529</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: Instability remains one of the most common complications after total hip arthroplasty (THA) and is a notable cause of patient morbidity, pain, and dissatisfaction. Despite advances in implant technology and surgical techniques, the national incidence of instability after THA remains poorly defined. As THA continues to rise, our study aimed to characterize the contemporary volume and economic impact of revision THA (rTHA) for instability in the United States (U.S.). METHODS: There were two national databases that were queried to identify inpatient and outpatient rTHA cases for instability between 2012 and 2022. Exclusion criteria included patients who presented with a periprosthetic joint infection. The national volume of rTHA for instability was calculated, and projected volume...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 7</div>
+        <div class="article-title">Sex-Based Differences in Outcomes, Clinical Benefit, and Survivorship in Patients With Borderline Hip Dysplasia Undergoing Hip Arthroscopy at a Minimum 5-Year Follow-up: A Propensity-Matched Comparison Study.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Maldonado DR, Walsh EG, Schab AR et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Am J Sports Med</span>
+            <span class="pmid-badge">PMID: 41823323</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: Data on midterm outcomes in patients with borderline hip dysplasia (BHD) based on sex differences after hip arthroscopy are scarce. PURPOSE: To report sex-based differences in patient-reported outcome measures (PROMs), clinical benefit, and survivorship in patients with BHD who underwent hip arthroscopy at a minimum 5-year follow-up. STUDY DESIGN: Cohort study; Level of evidence, 3. METHODS: Data were retrospectively reviewed for all patients with BHD who underwent primary hip arthroscopy with a lateral center-edge angle (LCEA) between 18° and 25° from 2008 to 2018. The exclusion criteria were as follows: LCEA <18º or >25º, previous ipsilateral hip surgery or conditions, and Tönnis grade >1. The modified Harris Hip Score (mHHS), Non-arthritic Hip Score (NAHS), and visual analog...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 8</div>
+        <div class="article-title">Impact of Acetabular Labral Tear Location on Patient-Reported Outcomes and Conversion to Total Hip Arthroplasty After Hip Arthroscopy With an 8-Year Minimum Follow-up.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Woodrow JG, Mun JS, Allen BJ et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Orthop J Sports Med</span>
+            <span class="pmid-badge">PMID: 42046834</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: Acetabular labral tears are a common cause of hip pain. While larger tear size has been linked to worse outcomes after arthroscopic treatment, the influence of labral tear location remains incompletely understood. PURPOSE: To investigate how labral tear location affects functional outcomes, conversion to total hip arthroplasty (THA), and patient satisfaction after arthroscopy. STUDY DESIGN: Cohort study; Level of evidence, 3. METHODS: Patients who underwent primary hip arthroscopy were retrospectively sent online surveys at a minimum of 8 years after their surgery. Tear location was classified into superior, anterosuperior, and posterosuperior based on intraoperative findings. Outcomes included patient-reported outcome measures, conversion to THA, Patient Acceptable Symptom Sta...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 9</div>
+        <div class="article-title">Predictors of Achieving the Patient Acceptable Symptom State at 5 Years After Primary Hip Arthroscopy in High-Level Adult Athletes.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Owens JS, Lee MS, Jimenez AE et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Am J Sports Med</span>
+            <span class="pmid-badge">PMID: 41992603</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: Variables predictive of achieving clinically meaningful outcomes in high-level adult athletes after primary hip arthroscopy at midterm follow-up remain incompletely defined. PURPOSE: To identify variables predictive of achieving the patient acceptable symptom state (PASS) for the Hip Outcome Score-Sports-Specific Subscale (HOS-SSS) at a minimum 5-year follow-up after primary hip arthroscopy in high-level adult athletes. STUDY DESIGN: Case-control study; Level of evidence, 3. METHODS: Data were prospectively collected and retrospectively reviewed for adult (≥18 years old) athletes who underwent primary hip arthroscopy for femoroacetabular impingement syndrome between February 2010 and August 2016. Inclusion criteria consisted of participation in high school, collegiate, or profe...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 10</div>
+        <div class="article-title">Hip Arthroscopy With Periportal Capsulotomy for Femoroacetabular Impingement Syndrome Shows Clinically Meaningful Outcomes Improvement at Midterm 5-Year Follow-Up.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Chen KY, Pepic L, Brumm ZG et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Arthroscopy</span>
+            <span class="pmid-badge">PMID: 42033065</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>PURPOSE: To analyze minimum 5-year outcomes after arthroscopic treatment of femoroacetabular impingement syndrome (FAIS) utilizing the periportal capsulotomy technique for joint access without capsular closure. METHODS: A retrospective review of a prospectively collected database of patients undergoing primary hip arthroscopy for FAIS without clinical signs of hypermobility was performed to analyze patients who underwent hip arthroscopy utilizing the periportal capsulotomy technique without capsule closure with minimum 5-year follow-up. Periportal capsulotomy was utilized for joint access, and arthroscopic labral treatment and osteochondroplasty were completed as indicated without capsular closure. Patient demographics, surgical details, and complications were recorded. Pre- and postoperat...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 11</div>
+        <div class="article-title">Psychiatric Diagnoses and Outcomes After Hip Arthroscopy: A Systematic Review and Meta-analysis.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Villegas Meza AD, Nocek M, Morales Lugo B et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Am J Sports Med</span>
+            <span class="pmid-badge">PMID: 41947484</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: Psychiatric comorbidity-most commonly depression and anxiety-is frequently reported among patients undergoing hip arthroscopy and may influence postoperative trajectories, but existing analyses vary in scope and methods, limiting clinical interpretation. PURPOSE: To determine whether recorded psychiatric diagnoses are associated with worse surgical, patient-reported, and health care utilization outcomes after hip arthroscopy. STUDY DESIGN: Systematic review and meta-analysis; Level of evidence, 3. METHODS: The authors conducted a PRISMA (Preferred Reporting Items for Systematic Reviews and Meta-Analyses)-compliant search (International Prospective Register of Systematic Reviews [PROSPERO] CRD420251101816) of the MEDLINE, Embase, Web of Science, and PsycINFO databases to identif...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 12</div>
+        <div class="article-title">The Influence of Athlete-Specific Factors on Time to Return to Sport Clearance Following Hip Arthroscopy for Femoroacetabular Impingement Syndrome in Division I Collegiate Athletes.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Kuik ML, Blomquist MB, Knurr KA et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Orthop J Sports Med</span>
+            <span class="pmid-badge">PMID: 42052230</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: High-level athletes who undergo hip arthroscopy for femoroacetabular impingement syndrome (FAIS) return to sport (RTS) at a high rate. However, the influence of athlete-specific factors, including sport, sex, and clinical and surgical findings, on the time to RTS remains unclear. PURPOSE: To determine if the time to RTS clearance is influenced by sport and sex in collegiate athletes following hip arthroscopy, as well as determine if the time to RTS is impacted by clinical and surgical factors. STUDY DESIGN: Cohort study; Level of evidence, 2. METHODS: In total, 62 Division I collegiate athletes (26 female; 89 hips) who underwent hip arthroscopy for FAIS between January 2017 and July 2024 were included in this analysis of routinely collected health and performance data. Demograp...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 13</div>
+        <div class="article-title">Does Surgical Technique Matter? A Retrospective Analysis of Five-Year Outcomes After Arthroscopic vs. Open Femoroacetabular Impingement Syndrome Correction.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Ghafarian A, Wajahath M, Hodson N et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Orthop Rev (Pavia)</span>
+            <span class="pmid-badge">PMID: 42077328</span>
+            <span class="tier-badge tier-B/C">B/C</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: Femoroacetabular impingement syndrome (FAIS) is a major cause of chronic hip pain and early osteoarthritis. Surgical correction, traditionally via open surgical dislocation and increasingly via hip arthroscopy, aims to restore hip function by correcting bony morphology. While both techniques address cam and pincer lesions, the long-term implications of the surgical approach and specific impingement morphology on five-year structural outcomes, including hip instability, osteoarthritis (OA) progression, and conversion to total hip arthroplasty (THA), remain poorly defined. METHODS: We conducted a retrospective cohort study using the TriNetX US Collaborative Network, analyzing de-identified electronic medical records from 2,725 patients (2,321 arthroscopic, 404 open) who underwent...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 14</div>
+        <div class="article-title">Effect of Paralabral Cysts on 5-Year Patient-Reported Outcomes After Hip Arthroscopy for Labral Tear.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Sun H, Yang F, Zhou S et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Orthop J Sports Med</span>
+            <span class="pmid-badge">PMID: 42110493</span>
+            <span class="tier-badge tier-A">A</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND: Paralabral cysts are one of the signs of labral injury; however, it remains unclear whether they affect the mid-term clinical outcomes after hip arthroscopy. PURPOSE: To compare the midterm patient-reported outcomes (PROs) of hip arthroscopy for labral tear with or without paralabral cysts, with a minimum follow-up of 5 years. STUDY DESIGN: Cohort study; Level of evidence, 3. METHODS: A retrospective matched cohort study was conducted on patients who underwent unilateral hip arthroscopy for labral tear between November 2015 and September 2019. Exclusion criteria comprised nonlabral tear indications, prior hip surgery, incomplete data, or loss to follow-up. Patients with paralabral cysts confirmed by magnetic resonance imaging (MRI) were designated as the cyst group (n = 35), wh...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 15</div>
+        <div class="article-title">Hip instability and scoliosis in children with spinal muscular atrophy: a single center retrospective study in the United Arab Emirates.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Al-Dulaimi H, Alabdullah M, AlGhanim S et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>Front Pediatr</span>
+            <span class="pmid-badge">PMID: 42088756</span>
+            <span class="tier-badge tier-B/C">B/C</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>INTRODUCTION: Hip instability is an important complication of spinal muscular atrophy (SMA), which leads to various functional impairments, including mobility challenges and difficulties with daily care. The primary objective of this study is to determine the prevalence and severity of hip instability in a cohort of SMA patients managed at a tertiary care center. The prevalence of scoliosis and its association with hip instability in children with SMA were also assessed. METHODS: This is a retrospective cross-sectional study including children with a genetic diagnosis of SMA and available hip x-rays, conducted between 2018 and 2023. Patients were grouped based on SMA type and motor status (non-sitters, sitters, or walkers). Relevant parameters were collected including hip subluxation/dislo...</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 16</div>
+        <div class="article-title">Common MRI findings in pre-signing medical assessments of professional soccer players.</div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span>Höhne E, Mahmoudi S, Vogl T et al.</span>
+            <span class="meta-item"><span class="meta-icon">📚</span>BMJ Open Sport Exerc Med</span>
+            <span class="pmid-badge">PMID: 42093764</span>
+            <span class="tier-badge tier-Aplus">A+</span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p><strong>摘要：</strong>BACKGROUND/AIM: In professional soccer, comprehensive musculoskeletal assessments are performed prior to player transfers to evaluate both the current condition and future risk of injury. MRI plays a crucial role in this process, effectively revealing musculoskeletal findings even in the absence of symptoms. This study presents common musculoskeletal MRI findings in professional soccer players undergoing pre-signing assessments and their associations with age, playing position and footedness. METHODS: In this retrospective study, musculoskeletal 3 Tesla MRI scans obtained during pre-signing medical assessments of professional soccer players from August 2019 to March 2025 were included. Clinical data were extracted from medical records and supplemented with publicly available player informa...</p>
+    </div>
+</article>
+        </main>
+        
+        <footer class="footer">
+            <div class="footer-divider"></div>
+            <p>文献检索来源：PubMed (NCBI) | 整理日期：2026年6月1日</p>
+            <p style="margin-top: 4px; opacity: 0.7;">本资料仅供学术交流与科普宣传使用</p>
+        </footer>
+    </div>
+</body>
+</html>

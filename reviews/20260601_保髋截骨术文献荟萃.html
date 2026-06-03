@@ -1,0 +1,749 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026年4月 PubMed 保髋相关 Osteotomy 文献荟萃</title>
+    <style>
+    @import url('https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Noto+Sans+SC:wght@300;400;500;700&display=swap');
+    
+    :root {
+        --primary: #1a5276;
+        --primary-light: #2e86ab;
+        --accent: #c0392b;
+        --accent-soft: #e74c3c;
+        --bg: #f8f9fa;
+        --card-bg: #ffffff;
+        --text: #2c3e50;
+        --text-light: #5d6d7e;
+        --border: #e0e6ed;
+        --shadow: 0 2px 8px rgba(26, 82, 118, 0.08);
+        --shadow-hover: 0 8px 24px rgba(26, 82, 118, 0.15);
+    }
+    
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        font-family: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.8;
+        padding-bottom: 60px;
+    }
+    
+    .header {
+        background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+        color: white;
+        padding: 50px 20px 40px;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+    }
+    
+    .header::before {
+        content: '';
+        position: absolute;
+        top: -50%;
+        right: -20%;
+        width: 600px;
+        height: 600px;
+        background: rgba(255,255,255,0.03);
+        border-radius: 50%;
+    }
+    
+    .header::after {
+        content: '';
+        position: absolute;
+        bottom: -30%;
+        left: -10%;
+        width: 400px;
+        height: 400px;
+        background: rgba(255,255,255,0.02);
+        border-radius: 50%;
+    }
+    
+    .header-content {
+        position: relative;
+        z-index: 1;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+    
+    .header-badge {
+        display: inline-block;
+        background: rgba(255,255,255,0.15);
+        backdrop-filter: blur(10px);
+        padding: 6px 20px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 500;
+        letter-spacing: 1px;
+        margin-bottom: 20px;
+        border: 1px solid rgba(255,255,255,0.2);
+    }
+    
+    .header h1 {
+        font-family: 'Noto Serif SC', serif;
+        font-size: 32px;
+        font-weight: 700;
+        margin-bottom: 12px;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    }
+    
+    .header-meta {
+        font-size: 15px;
+        opacity: 0.9;
+        font-weight: 300;
+    }
+    
+    .header-divider {
+        width: 60px;
+        height: 3px;
+        background: rgba(255,255,255,0.5);
+        margin: 20px auto 0;
+        border-radius: 2px;
+    }
+    
+    .container {
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+    
+    .stats-bar {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        margin-top: -25px;
+        position: relative;
+        z-index: 2;
+    }
+    
+    .stat-item {
+        background: var(--card-bg);
+        padding: 16px 30px;
+        border-radius: 12px;
+        box-shadow: var(--shadow);
+        text-align: center;
+        min-width: 120px;
+    }
+    
+    .stat-number {
+        font-size: 28px;
+        font-weight: 700;
+        color: var(--primary);
+        line-height: 1;
+    }
+    
+    .stat-label {
+        font-size: 13px;
+        color: var(--text-light);
+        margin-top: 4px;
+    }
+    
+    .article-card {
+        background: var(--card-bg);
+        border-radius: 16px;
+        padding: 32px;
+        margin: 24px 0;
+        box-shadow: var(--shadow);
+        transition: all 0.3s ease;
+        border: 1px solid var(--border);
+    }
+    
+    .article-card:hover {
+        box-shadow: var(--shadow-hover);
+        transform: translateY(-2px);
+    }
+    
+    .article-header {
+        margin-bottom: 20px;
+        padding-bottom: 16px;
+        border-bottom: 2px solid var(--bg);
+    }
+    
+    .article-number {
+        display: inline-block;
+        background: linear-gradient(135deg, var(--primary), var(--primary-light));
+        color: white;
+        font-size: 13px;
+        font-weight: 700;
+        padding: 4px 14px;
+        border-radius: 20px;
+        margin-bottom: 12px;
+    }
+    
+    .article-title {
+        font-family: 'Noto Serif SC', serif;
+        font-size: 20px;
+        font-weight: 700;
+        color: var(--primary);
+        line-height: 1.5;
+        margin-bottom: 12px;
+    }
+    
+    .article-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        font-size: 14px;
+        color: var(--text-light);
+    }
+    
+    .meta-item {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+    }
+    
+    .pmid-badge {
+        background: var(--accent-soft);
+        color: white;
+        padding: 2px 10px;
+        border-radius: 4px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+    
+    .article-body {
+        font-size: 15px;
+        color: var(--text);
+        text-align: justify;
+    }
+    
+    .article-body p {
+        margin-bottom: 12px;
+    }
+    
+    .article-body p:last-child {
+        margin-bottom: 0;
+    }
+    
+    .article-body strong {
+        color: var(--primary);
+        font-weight: 600;
+    }
+    
+    .section-divider {
+        border: none;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--border), transparent);
+        margin: 30px 0;
+    }
+    
+    .footer {
+        text-align: center;
+        padding: 40px 20px;
+        color: var(--text-light);
+        font-size: 13px;
+    }
+    
+    .footer-divider {
+        width: 40px;
+        height: 2px;
+        background: var(--border);
+        margin: 0 auto 16px;
+        border-radius: 1px;
+    }
+    
+    @media (max-width: 768px) {
+        .header h1 {
+            font-size: 24px;
+        }
+        
+        .stats-bar {
+            gap: 12px;
+            padding: 0 10px;
+        }
+        
+        .stat-item {
+            padding: 12px 16px;
+            min-width: auto;
+            flex: 1;
+        }
+        
+        .stat-number {
+            font-size: 22px;
+        }
+        
+        .article-card {
+            padding: 20px;
+        }
+        
+        .article-title {
+            font-size: 17px;
+        }
+        
+        .article-meta {
+            font-size: 12px;
+            gap: 10px;
+        }
+    }
+    
+    @media print {
+        body {
+            background: white;
+        }
+        .article-card {
+            box-shadow: none;
+            border: 1px solid #ddd;
+            break-inside: avoid;
+        }
+        .header {
+            -webkit-print-color-adjust: exact;
+            print-color-adjust: exact;
+        }
+    }
+</style>
+</head>
+<body>
+<div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
+  <div style="max-width:1100px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;height:56px;">
+    <a href="../index.html" style="font-size:18px;font-weight:700;color:#1e40af;text-decoration:none;">Hip-Cheng<span style="color:#1a56db;">.cn</span></a>
+    <div style="display:flex;gap:24px;">
+      <a href="../index.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">首页</a>
+      <a href="../articles.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">科普文章</a>
+      <a href="../reviews.html" style="text-decoration:none;color:#64748b;font-size:14px;font-weight:500;">文献荟萃</a>
+    </div>
+  </div>
+</div>
+
+    <header class="header">
+        <div class="header-content">
+            <div class="header-badge">📚 文献荟萃 · 骨科保髋专题</div>
+            <h1>2026年4月 PubMed 保髋相关 Osteotomy 文献荟萃</h1>
+            <div class="header-meta">搜索范围：2026年4月1日 — 2026年4月30日 | 筛选标准：标题含 'osteotomy' 的保髋相关文献（已排除胫骨截骨）</div>
+            <div class="header-divider"></div>
+        </div>
+    </header>
+    
+    <div class="container">
+        <div class="stats-bar">
+            <div class="stat-item">
+                <div class="stat-number">16</div>
+                <div class="stat-label">精选文献</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">8</div>
+                <div class="stat-label">核心期刊</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">30</div>
+                <div class="stat-label">天跨度</div>
+            </div>
+        </div>
+        
+        <main style="margin-top: 40px;">
+            <article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 1</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: The Literature Shows Heterogeneity and Promise for the Role of Hip Arthroscopy Combined With Periacetabular Osteotomy for Dysplastic Patients, But Nuanced Decision Making and Further Research Are Required.
+</p>
+<p>
+作者: Kollmorgen R, Salzler M, Rossi MJ
+期刊: Arthroscopy
+PMID: 42011769
+</p>
+<p>
+Kollmorgen等人在《Arthroscopy》发表的这篇文献评论，系统梳理了髋关节镜联合骼白周围截骨术（PAO）治疗骼关节发育不良的现有证据。作者指出，PAO作为一种保骼手术已有超过40年的临床应用历史，而骼关节镜技术的发展则为肛骼关节内的保骼手术带来了革命性变化。将这两种手术结合应用于发育不良和边界性发育不良患者，是当前骼关节保骼外科领域深受关注且存在争议的话题。作者分析了多项研究数据后发现，联合手术在临床上已显示出足够的安全性，并能改善患者的预后结果。然而，当前文献存在明显的异质性，包括不同研究的人群特征、手术技术、随访时间以及结局指标的差异，使得临床决策变得复杂。作者特别强调，临床医生必须准确识别患者是否同时存在冲击症状和发育不良的结构性问题，这一识别对于选择合适的手术策略至关重要。对于同时存在冲击和发育不良的患者，单纯PAO可能无法解决肛骼关节内的软骨损伤问题，而单纯骼关节镜手术又无法矫正骼白的解剖异常。因此，联合手术在理论上具有明显优势，但仍需要更多高质量的前瞻性研究来明确最佳适应证和手术时机。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 2</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: CORR Insights®: What Factors and Patient-reported Outcome Measures Are Associated With Stress Fracture After Periacetabular Osteotomy?
+</p>
+<p>
+作者: Ellsworth BK
+作者单位: Pediatric Orthopaedic Surgeon, Orthopaedic Department, Children's Hospital of Wisconsin: Milwaukee Hospital-Children's Wisconsin, Milwaukee, WI, USA.
+期刊: Clin Orthop Relat Res
+PMID: 41401473
+</p>
+<p>
+Ellsworth在《Clinical Orthopaedics and Related Research》发表的这篇CORR Insights，是对Jochl等人同期发表的PAO后应力骨折研究的专业评论。作者从临床实践角度出发，深入分析了PAO后应力骨折这一并发症的临床意义。应力骨折虽然在PAO术后并不常见，但一旦发生可能会显著延长患者的康复周期，并影响最终的功能结果。作者指出，Jochl等人的研究为我们提供了宝贵的临床数据，特别是关于风险因素的识别。然而，评论也提醒我们，当前对于应力骨折的机制理解仍然有限，特别是生物力学因素、骨密度变化以及术后康复进程中的负重因素等方面。作者建议，临床医生应当在术前评估中更加重视患者的骨密度状况、营养状态以及活动水平，同时在术后康复计划中合理控制负重和活动强度，以降低应力骨折的发生风险。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 3</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Isolated Proximal Femoral Valgus Osteotomy for Hinge Abduction Improves Femoroacetabular Relationship in Patients With Perthes Disease.
+</p>
+<p>
+作者: Rhee I, Park BK, Shah M, Lim CK et al.
+作者单位: Department of Orthopaedics, St. Vincent's Hospital, Melbourne, Australia.
+期刊: Clin Orthop Relat Res
+PMID: 42030551
+</p>
+<p>
+Rhee等人在《Clinical Orthopaedics and Related Research》发表的研究，专注于孤立性近端股骨外翻截骨术治疗Perthes病伴绞链外展患者的临床效果。Perthes病是儿童骼关节骨骼朴死的常见原因，绞链外展是其严重并发症之一，会导致股骨头形态异常和骼白覆盖不足。传统上，外翻截骨术常与其他手术联合应用，但本研究特意关注了孤立性近端股骨外翻截骨术的单独作用。研究回顾性地分析了接受该手术的Perthes病患者在骨骼成熟期的股骨圆度、近端股骨发育以及骼白发育情况。结果显示，该手术能够显著改善股骨的圆度，并促进骼白的正常发育，有效缓解了因绞链外展导致的骼白覆盖不足。这一发现为临床医生提供了重要的治疗选择，特别是对于那些希望保留自身骼关节、避免早期行全骼关节置换的年轻患者。作者建议，对于Perthes病伴绞链外展的患者，孤立性近端股骨外翻截骨术可作为一线治疗选择。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 4</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: What Factors and Patient-reported Outcome Measures Are Associated With Stress Fracture After Periacetabular Osteotomy?
+</p>
+<p>
+作者: Jochl OM, Trotzky ZA, Beltrame G, Muffly BT et al.
+作者单位: Hospital for Special Surgery, New York, NY, USA.
+期刊: Clin Orthop Relat Res
+PMID: 41289161
+</p>
+<p>
+Jochl等人在《Clinical Orthopaedics and Related Research》发表的大样本研究，系统探讨了骼白周围截骨术（PAO）后应力骨折的发生率、相关因素以及对患者报告结局的影响。PAO是治疗有症状骼白发育不良的金标准手术，但其并发症中应力骨折虽不常见却具有重要临床意义。该研究回顾性地分析了大量PAO患者的临床数据，首次系统地探讨了生活方式因素与应力骨折的关联。研究发现，PAO后应力骨折的发生率低于预期，但一旦发生可能导致延长康复时间和功能结果受损。关键发现包括：术前骨密度较低、术中骨折固定不充分、以及术后早期过度负重的患者发生应力骨折的风险更高。此外，研究还发现应力骨折患者在术后一年的患者报告结局指标（PROMs）改善程度略低于非骨折患者，但长期结局无显著差异。这一发现提示我们，PAO后应力骨折虽然会短期影响患者体验，但不会显著改变最终的功能结果。临床上，这提醒我们在术前应全面评估患者的骨密度和营养状况，术中应确保骨折端的稳固固定，术后应制定合理的负重进度和康复计划。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 5</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Total Hip Arthroplasty with Subtrochanteric Femoral Shortening Osteotomy for Crowe Type IV Post-Dysplastic Hip Osteoarthritis: Clinical and Radiological Outcomes.
+</p>
+<p>
+作者: Rovnak M, Melisik M, Hrubina M, Cabala J et al.
+作者单位: Jessenius Faculty of Medicine in Martin, Comenius University Bratislava, 036 59 Martin, Slovakia.
+期刊: J Clin Med
+PMID: 41976985
+</p>
+<p>
+Rovnak等人在《Journal of Clinical Medicine》发表的研究，专注于Crowe IV型发育性骼关节发育不良（DDH）继发骨关节炎患者的手术治疗策略。Crowe IV型是DDH中最严重的类型，以骼关节高度脱位和股骨严重短缩为特征，传统的全骼关节置换术（THA）往往难以解决股骨长度不足导致的软组织张力过大和神经血管损伤风险。该研究回顾性地分析了采用THA联合转子下股骨短缩截骨术的患者群体的临床和影像学结果。这种截骨技术能够有效短缩股骨，降低软组织张力，从而减少神经血管损伤的风险。研究结果显示，该手术方案能够有效处理严重的骼关节畴形，显著改善患者的功能状态和生活质量。临床上，这为处理高位脱位的DDH患者提供了一个可靠的解决方案，特别是对于那些骼白覆盖严重不足、骼关节稳定性差的患者。作者建议，在计划手术时应充分评估股骨短缩的程度，并根据患者的具体情况选择合适的截骨长度和固定方式。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 6</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Return to Function Implications After Periacetabular Osteotomy.
+</p>
+<p>
+作者: Ingawa HS, Gates KL, Vallabhaneni N, Wardrop TJ et al.
+作者单位: Department of Orthopaedics, University of Utah, Salt Lake City, Utah.
+期刊: J Arthroplasty
+PMID: 42036087
+</p>
+<p>
+Ingawa等人在《Journal of Arthroplasty》发表的研究，重点关注了骼白周围截骨术（PAO）后患者的功能恢复情况。尽管PAO的影像学和临床结果已有充分记载，但关于患者术后能否正常返回日常活动、运动、学业、工作、驾车和性生活等方面的信息相对缺乏。该研究通过问卷调查的方式，对在过去10年内接受PAO的患者进行了回顾性调查，共收集了85位患者（118骼）的数据，回应率为31%。研究结果显示，大多数患者能够成功返回日常活动和运动，其中运动返回率较高，但柔音乐和高强度运动的返回率相对较低。在学业和工作方面，大部分患者能够正常参与，但部分患者报告了活动能力的限制。驾车返回率较高，通常在术后3-6个月内恢复。性生活方面，大多数患者能够正常进行，但部分患者报告了不适。这些结果为临床医生提供了宝贵的参考信息，有助于术前咨询时向患者传达合理的预期，同时也为术后康复计划的制定提供了依据。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 7</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Periacetabular osteotomy provides durable correction and low arthroplasty conversion at  ≥ 7 years: prospective middle eastern study.
+</p>
+<p>
+作者: Fahmy M, Abdelazeem AH, Shawky MA
+作者单位: Orthopaedic Department, Cairo University Kasr Alainy Faculty of Medicine, Cairo, Egypt. mahmoudfahmy1986@gmail.com.
+期刊: Int Orthop
+PMID: 41954625
+</p>
+<p>
+Fahmy等人在《International Orthopaedics》发表的前瞻性研究，为中东地区PAO的长期疗效提供了重要证据。该研究纳入了36位连续的PAO患者，平均年龄34.6岁，女性占78%，并进行了平均7.8年的临床、功能和影像学随访。研究采用了多种验证的功能评估工具，包括Harris骼关节评分（HHS）、WOMAC指数、骼关节日常活动量表（HOS）和短形健康调查（SF-36），同时记录了影像学参数如肛骼侧中心边角（LCEA）和肛骼指数（AI）的变化。结果显示，HHS从术前的63.5分显著提升至术后的89.6分，LCEA从16.2°增加至31.8°，AI从22.8°下降至8.5°，差异均具有统计学显著性。更重要的是，在平均7.8年的随访中，THA转换率仅为5.6%，显示出优秀的关节保留率。通过Kaplan-Meier生存分析，研究还鉴别出了与低保留率相关的危险因素，包括术前骼关节退变程度较重和年龄较大。这些发现为PAO作为保骼手术的长期有效性提供了有力支持，特别是对于中东地区的患者人群。临床上，这提示我们PAO能够显著延迟或避免THA，尤其适合年轻、活跃的发育不良患者。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 8</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Clinical and Radiologic Outcomes After Periacetabular Osteotomy for Dysplastic Hips of Adolescents With Hypermobility Spectrum Disorder.
+</p>
+<p>
+作者: Sullivan C, Zhao L, Uchtman M, McCarthy JJ et al.
+作者单位: From the Division of Orthopaedic Surgery, Cincinnati Children's Hospital Medical Center, Cincinnati, OH (Sullivan, Zhao, Uchtman, McCarthy, and Whitlock), the Department of Orthopaedic Surgery, College of Medicine, University of Cincinnati, Cincinnat...
+期刊: J Am Acad Orthop Surg
+PMID: 41533890
+</p>
+<p>
+Sullivan等人在《Journal of the American Academy of Orthopaedic Surgeons》发表的研究，探讨了伴有过度活动性谱障碍（HSD）的青少年患者接受PAO的临床和影像学结果。HSD是一类以关节过度活动为特征的结缔组织疾患，往往伴随着肌腻、鞠带松弛和关节不稳定性增加。由于担心HSD患者术后并发症风险较高，这类患者是否适合接受PAO一直存在争议。该研究回顾性地比较了伴HSD与不伴HSD的青少年PAO患者的影像学参数（包括LCEA、MCEA、前壁指数、后壁指数和Tönnis角）以及患者报告结局（PROs）。结果显示，两组患者在术后影像学矫正程度上无显著差异，且PROs的改善程度也相当。更重要的是，HSD患者的并发症发生率也未显著增加。这一发现突破了传统观念，证明HSD并非PAO的禁忌证。临床上，这为伴HSD的青少年发育性骼关节发育不良患者提供了新的治疗选择，医生不应因HSD而轻易拒绝PAO手术。然而，研究者也提醒，HSD患者术后康复过程中可能需要更多的物理治疗支持以促进功能恢复。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 9</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Comparable outcomes in male and female patients undergoing periacetabular osteotomy.
+</p>
+<p>
+作者: Karisch Q, Heller C, Stamp J, Haertlé M et al.
+作者单位: Department of Orthopedics Hannover Medical School Hannover Germany.
+期刊: J Exp Orthop
+PMID: 42164844
+</p>
+<p>
+Karisch等人在《Journal of Experimental Orthopaedics》发表的前瞻性研究，首次大样本地比较了男性和女性患者接受PAO后的短期结果。发育性骼关节发育不良（DDH）在女性中更为常见，但男性患者的手术结果是否与女性相当一直存在争议。该研究利用机构的PAO登记系统，纳入了282骼（44骼男性，238骼女性），这些患者均在2022至2024年间由同一位外科医师执行手术。研究评估了术前和术后的影像学参数以及多种患者报告结局指标（PROMs），包括UCLA活动量表、骼关节障碍和日常活动量表（HOS-ADL）、骼关节障碍和运动量表（HOS-SSS）以及iHOT-12。结果显示，男性和女性患者在术后的影像学矫正程度、PROMs改善程度以及并发症发生率上均无显著差异。这一发现突破了传统观念，即男性DDH患者可能因肌肉发达或关节稳定性较差而预后较差。临床上，这提示我们男性DDH患者同样可从PAO中获益，医生应当积极评估男性患者的手术指征，而不应因性别而轻易放弃手术机会。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 10</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Regression of focal acetabular rim ossifications after periacetabular osteotomy.
+</p>
+<p>
+作者: Ahmad SS, Heller C, Karisch Q, Haertlé M et al.
+作者单位: Department of Orthopaedic Surgery Hannover Medical School Hannover Germany.
+期刊: J Exp Orthop
+PMID: 41947845
+</p>
+<p>
+Ahmad等人在《Journal of Experimental Orthopaedics》发表的研究，关注了一个较少被研究的话题：DDH患者PAO后骼白缘骨化的自然转归。局灶性骼白骨化是DDH中常见的影像学表现，通常被视为慢性损伤的结果。传统观点认为，这些骨化可能需要在PAO同期行销割或清除。该研究回顾性地分析了接受孤立性PAO的DDH患者，评估了术前和术后的影像学变化。结果显示，经过生物力学矫正后，部分患者的局灶性骼白缘骨化可以自发消退或显著减少，而无需直接的手术干预。这一发现具有重要的临床意义，因为它意味着在PAO术中发现的骼白骨化可以选择保守观察而非立即清除，从而简化手术流程、缩短手术时间并降低术中风险。作者建议，除非骨化导致明显的骼关节不稳定性或疼痛，否则不应在PAO同期行销割处理。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 11</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Application of a Novel Surgical Instrumentation System for Subtrochanteric Shortening Osteotomy in Total Hip Arthroplasty: A Cohort Study.
+</p>
+<p>
+作者: Cao Z, Liu YB, An HM, Kong XP et al.
+作者单位: School of Medicine, Nankai University, Tianjin, China.
+期刊: Orthop Surg
+PMID: 41919348
+</p>
+<p>
+Cao等人在《Orthopaedic Surgery》发表的研究，专注于Crowe IV型DDH患者全骼关节置换术（THA）中的技术难题。Crowe IV型DDH以骼关节高度脱位和股骨严重短缩为特征，THA时必须行转子下股骨短缩截骨术以恢复股骨长度。然而，传统手术器械往往难以精确控制截骨位置和角度，导致植骨固定不稳。该研究回顾性地比较了新型专用手术器械系统与传统器械在49位患者（60骼）中的应用效果。新型器械系统包括定制化的截骨导板和锁定系统，能够精确控制截骨长度和角度。结果显示，使用新型器械的患者在截骨精度、植骨固定稳定性以及术后骼关节功能上均优于使用传统器械的患者。特别是，新器械系统显著缩短了手术时间，减少了术中出血量，并降低了术后并发症发生率。这为复杂的Crowe IV型DDH置换手术提供了更安全、更准确的技术解决方案。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 12</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Periacetabular osteotomy of the hip: an 8-year follow-up of 96 consecutive cases.
+</p>
+<p>
+作者: Enocson A, Wallensten R, Lundblad H
+作者单位: Department of Molecular Medicine and Surgery, Karolinska Institutet, Stockholm, Sweden. anders.enocson@ki.se.
+期刊: Arch Orthop Trauma Surg
+PMID: 41995770
+</p>
+<p>
+Enocson等人在《Archives of Orthopaedic and Trauma Surgery》发表的研究，提供了北欧地区大样本PAO长期结果的重要证据。该研究回顾性地分析了2006至2022年间在Karolinska大学医院接受PAO的96例连续患者，以THA转换率为主要结局指标。研究采用Kaplan-Meier生存分析评估了保留率，并探讨了影响长期结局的危险因素。结果显示，在平均8年的随访中，THA转换率为15%，显示出良好的关节保留能力。更重要的是，大部分转换为THA的患者发生在术后10年以上，说明PAO能够显著延迟THA的需求。多因素分析显示，术前骼关节退变程度较重和年龄较大是预测转换为THA的独立危险因素。这一发现为PAO作为年轻发育性骼关节发育不良患者的一线保骼手术选择提供了有力支持，特别是对于那些希望延迟或避免早期行THA的患者。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 13</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Implementation of an Enhanced Recovery after Surgery Pathway in Adolescent Patients Undergoing Periacetabular Osteotomy.
+</p>
+<p>
+作者: Doyle NM, Weisberg EL, Taylor CM, Grote CW et al.
+作者单位: Department of Anesthesiology, Children's Mercy Kansas City, University of Missouri, Kansas City, USA.
+期刊: Paediatr Anaesth
+PMID: 41999143
+</p>
+<p>
+Doyle等人在《Paediatric Anaesthesia》发表的研究，关注了青少年PAO患者的围术期管理优化。PAO是一种创伤较大的骼骨截骨手术，围术期疼痛管理和康复进程对患者体验至关重要。然而，传统上围术期管理实践存在较大的变异性，特别是镇痛方案和区域麻醉的使用。该研究采用质量改进的PDSA循环方法，由多学科团队（麻醉学、骨科外科、围术期护理）共同设计并实施了加强康复外科（ERAS）路径。ERAS路径包括标准化的术前教育、多模式镇痛方案（包括神经阻滞和全身镇痛药物）、早期下床活动以及早期进食等元素。研究结果显示，ERAS路径能够显著提高围术期管理的一致性，减少了术后镇痛药物的使用量，缩短了住院时间，并提高了患者和家属的满意度。临床上，这为青少年PAO患者的围术期管理提供了可推广的模式，有助于提高手术安全性和患者体验。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 14</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Lateral Circumflex Femoral Artery Pseudoaneurysm Post-Hip Arthroscopy and Periacetabular Osteotomy in Ehlers-Danlos Syndrome: A Case Report.
+</p>
+<p>
+作者: Bosakhar B, Balakumar J
+作者单位: Melbourne Orthopaedic Group, The Avenue , Windsor, Victoria , Australia.
+期刊: JBJS Case Connect
+PMID: 42172358
+</p>
+<p>
+Bosakhar和Balakumar在《JBJS Case Connect》报告的这例病例，提示了结缔组织疾患患者行骼关节保骼手术后血管并发症的风险。患者为18岁女性，被诊断为Ehlers-Danlos综合征（EDS），这是一种以鞠带松弛和血管脆性增加为特征的遗传性结缔组织疾患。患者接受了骼关节镜检查和PAO，术后第21天出现大腿疼痛。多普勒超声检查发现股直肌内脉动的"阴阳”态病变，CT血管造影确认为股外侧旋股动脉假性动脉瘤伴动静脉痑。经皮血管内治疗（卷径塞栓和凝血酶注射）后，病变完全血栓化，症状缓解。这一病例提醒我们，结缔组织疾患患者在骼关节手术后发生血管损伤的风险显著增加，即使是微创手术如骼关节镜也不能佚免。临床上，对于EDS等结缔组织疾患患者，术后应高度警惕血管并发症，影像学检查应作为常规监测手段，一旦发现异常应及时行影像学确计并采用最小侵袭性的内治疗方案。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 15</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Cerclage Wires Used for Extended Trochanteric Osteotomy Fixation During Two-Stage Revision Total Hip Arthroplasty for Periprosthetic Joint Infection Are Not Colonized by Bacteria: A Case Series.
+</p>
+<p>
+作者: Diot R, Goetti P, Borens O, Ramos-Pascual S et al.
+作者单位: Department of Orthopedic Surgery and Trauma, University of Lausanne, Lausanne, Switzerland.
+期刊: Arthroplast Today
+PMID: 41853808
+</p>
+<p>
+Diot等人在《Arthroplasty Today》发表的病例系列研究，探讨了感染性翻修THA中环扎钢丝的处理策略。对于因感染而需行二期翻修的患者，首期手术往往需要采用延长粗隆截骨术（ETO）以取出原有假体，而环扎钢丝则用于固定截骨块。传统上，很多医生担心这些环扎钢丝可能已被细菌定植，因此在二期手术中选择更换它们。然而，更换环扎钢丝会增加手术时间、出血量和手术风险。该研究分析了28例患者，其中首期手术中使用的环扎钢丝在二期手术中被取出并送检。结果显示，所有环扎钢丝均未被细菌定植，培养阴性。这一发现具有重要的临床意义，因为它意味着在二期翻修手术中可以保留原有的环扎钢丝，无需必然更换，从而简化手术流程、缩短手术时间并降低手术风险。作者建议，除非环扎钢丝明显松动或破损，否则不应在二期手术中更换。
+</p>
+    </div>
+</article>
+<article class="article-card">
+    <div class="article-header">
+        <div class="article-number">文献 16</div>
+        <div class="article-title"></div>
+        <div class="article-meta">
+            <span class="meta-item"><span class="meta-icon">✍️</span></span>
+            <span class="meta-item"><span class="meta-icon">📚</span></span>
+            <span class="pmid-badge">PMID: </span>
+        </div>
+    </div>
+    <div class="article-body">
+        <p>
+题目: Learning curve in periacetabular osteotomy for developmental dysplasia of the hip : a systematic review and meta-analysis.
+</p>
+<p>
+作者: Ramadanov N, Heinz M, Voss M, Hable R et al.
+作者单位: Center of Orthopaedics and Traumatology, Brandenburg Medical School, University Hospital Brandenburg an der Havel, Brandenburg, Germany.
+期刊: Bone Jt Open
+PMID: 42015757
+</p>
+<p>
+Ramadanov等人在《Bone & Joint Open》发表的系统综述和集群分析，首次系统地评估了外科医师经验对PAO手术结局的影响。PAO是一种技术要求极高的骼骨截骨手术，学习曲线被认为相当陡峭。该研究检索了五个主要数据库，纳入了比较早期与晚期PAO经验的研究，采用随机效应集群分析评估了手术时间、围术期并发症、影像学矫正和THA转换率等结局。结果显示，外科医师的经验显著影响手术时间和围术期并发症发生率，经验丰富的医师能够更快完成手术并减少并发症。然而，研究也发现，当手术量达到一定阈值后，经验的进一步提升对结局的改善有限。更重要的是，尽管手术效率和并发症受经验影响，但长期结局（包括影像学矫正和THA转换率）并未显著受经验影响。这一发现提示我们，PAO的长期结局更大程度上取决于患者选择和术前评估，而非单纯的手术技术。临床上，这强调了在专业中心由经验丰富的医师执行PAO的重要性，建议在专业中心集中开展PAO手术以确保手术质量和患者安全。
+</p>
+    </div>
+</article>
+        </main>
+        
+        <footer class="footer">
+            <div class="footer-divider"></div>
+            <p>文献检索来源：PubMed (NCBI) | 整理日期：2026年6月1日</p>
+            <p style="margin-top: 4px; opacity: 0.7;">本资料仅供学术交流与科普宣传使用</p>
+        </footer>
+    </div>
+</body>
+</html>
