@@ -41,6 +41,14 @@
     .footer-divider { width: 40px; height: 2px; background: var(--border); margin: 0 auto 16px; border-radius: 1px; }
     @media (max-width: 768px) { .header h1 { font-size: 24px; } .stats-bar { gap: 12px; padding: 0 10px; } .stat-item { padding: 12px 16px; min-width: auto; flex: 1; } .stat-number { font-size: 22px; } .article-card { padding: 20px; } .article-title { font-size: 17px; } .article-meta { font-size: 11px; gap: 8px; } }
 </style>
+<script>
+(function(){
+  var host = location.hostname;
+  if (host !== 'hipcheng.cn' && host !== 'www.hipcheng.cn') {
+    location.replace('https://hipcheng.cn' + location.pathname + location.search + location.hash);
+  }
+})();
+</script>
 </head>
 <body>
 <div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">

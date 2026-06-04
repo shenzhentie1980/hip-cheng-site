@@ -299,6 +299,14 @@
         }
     }
 </style>
+<script>
+(function(){
+  var host = location.hostname;
+  if (host !== 'hipcheng.cn' && host !== 'www.hipcheng.cn') {
+    location.replace('https://hipcheng.cn' + location.pathname + location.search + location.hash);
+  }
+})();
+</script>
 </head>
 <body>
 <div id="site-nav" style="background:rgba(255,255,255,0.95);border-bottom:1px solid #e2e8f0;position:sticky;top:0;z-index:9999;">
